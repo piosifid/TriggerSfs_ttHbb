@@ -1,0 +1,89 @@
+plotting_style:
+  labels_mc:
+    TTToLNu2Q__ttB: "$t\\bar{t}$ B (5FS)"
+    TTToLNu2Q__ttC: "$t\\bar{t}$ C (5FS)"
+    TTToLNu2Q__ttLF: "$t\\bar{t}$ LF (5FS)"
+    TTBBtoLNu2Q_4FS__ttB: "$t\\bar{t}$ B (4FS)"
+    TTBBtoLNu2Q_4FS__ttC: "$t\\bar{t}$ C (4FS)"
+    TTBBtoLNu2Q_4FS__ttLF: "$t\\bar{t}$ LF (4FS)"
+    TTTo2L2Nu : "$t\\bar{t}$ dilepton"
+    TTH_Hto2B: "$t\\bar{t}$H($b\\bar{b}$)"
+    TTHtoNon2B: "$t\\bar{t}$H(other)"
+
+  samples_groups:
+    "TTV":
+      - TTLL_ML_to50
+      - TTLL_ML_50
+      - TTNuNu
+      - TTLNu
+      - TTZ
+    "V+jets":
+      - WJetsToLNu
+      - WJetsToLNu_3J,
+      - WJetsToLNu_4J,
+      - DYto2L-2Jets_MLL-10to50
+      - DYto2L-2Jets_MLL-50
+      - DYto2L-PtLL_100_200_1J
+      - DYto2L-PtLL_100_200_2J
+      - DYto2L-PtLL_200_400_1J
+      - DYto2L-PtLL_200_400_2J
+      - DYto2L-PtLL_400_600_1J
+      - DYto2L-PtLL_400_600_2J
+      - DYto2L-PtLL_600_2J
+      - DYto2L-PtLL_600_1J
+    "Single t":
+      - TWminus
+      - TWplus
+      - TBbarQ_t-channel
+      - TbarBQ_t-channel
+      - TBbarLNuB_s-channel
+      - TbarBLNuB_s-channel
+    "VV":
+      - ZZ
+      - WW
+      - WZ
+
+  colors_mc:
+    TTToLNu2Q__ttB: '#ccf43a' # light green
+    TTToLNu2Q__ttC: CMS_orange
+    TTToLNu2Q__ttLF: CMS_blue
+    TTBBtoLNu2Q_4FS__ttB: CMS_dark_orange
+    TTBBtoLNu2Q_4FS__ttC: '#98e838' # lime green
+    TTBBtoLNu2Q_4FS__ttLF: '#39ce31' # dark green
+    TTTo2L2Nu : CMS_brown
+    TTH_Hto2B: CMS_red
+    "Single t": CMS_gray
+    TTHtoNon2B: CMS_beige
+    "V+jets": CMS_purple
+    "TTV": CMS_light_blue
+    "VV": CMS_dark_gray
+
+
+  #opts_figure:
+  #  datamc:
+  #    figsize: [12,9]
+  #    ylim_log:
+  #      lo: 0.01
+  #      hi: 10000000
+
+  exclude_samples:
+    - TTToLNu2Q__ttB
+    - TTBBtoLNu2Q_4FS__ttC
+    - TTBBtoLNu2Q_4FS__ttLF
+
+#  rescale_samples:
+#    TTbbSemiLeptonic__TTbbSemiLeptonic_tt+B: 0.7465542103437566
+
+#  opts_sig:
+#    histtype: "step"
+#    stack: false
+#    flow: "sum"
+#    edges: true
+#    linestyle: solid
+#    linewidth: 1
+#
+#  blind_hists:
+#    categories: [semilep, SR, 4jSR, 5jSR, '>=6jSR']
+#    histograms:
+#      spanet_tthbb_transformed: [0.6, 1.0]
+#      spanet_tthbb: [0.6, 1.0]

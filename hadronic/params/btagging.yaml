@@ -1,0 +1,185 @@
+btag_efficiency:
+  sample_groups:
+    ttH:
+      - TTH_Hto2B
+    "ttH_nonbb":
+      - TTHtoNon2B
+    "QCD":
+      - QCD
+    ttB:
+      - TTBBtoLNu2Q_4FS__ttB
+      - TTBBto4Q_4FS__ttB
+    ttC:
+      - TTtoLNu2Q__ttC
+      - TTto4Q__ttC
+    ttLF:
+      - TTtoLNu2Q__ttLF
+      - TTto4Q__ttLF
+    singletop:
+      - singletop
+    TTV:
+      - TTV
+    VJets:
+      - VJets
+
+  bjet_hists:
+    btagDeepFlavB:
+      - bjets_deepJet_L_pt_eta_flav
+      - bjets_deepJet_M_pt_eta_flav
+      - bjets_deepJet_T_pt_eta_flav
+      #- bjets_deepJet_XT_pt_eta_flav
+      #- bjets_deepJet_XXT_pt_eta_flav
+    btagPNetB:
+      - bjets_particleNet_L_pt_eta_flav
+      - bjets_particleNet_M_pt_eta_flav
+      - bjets_particleNet_T_pt_eta_flav
+      #- bjets_particleNet_XT_pt_eta_flav
+      #- bjets_particleNet_XXT_pt_eta_flav
+    btagRobustParTAK4B:
+      - bjets_robustParticleTransformer_L_pt_eta_flav
+      - bjets_robustParticleTransformer_M_pt_eta_flav
+      - bjets_robustParticleTransformer_T_pt_eta_flav
+      #- bjets_robustParticleTransformer_XT_pt_eta_flav
+      #- bjets_robustParticleTransformer_XXT_pt_eta_flav
+    #UParTAK4:
+    #  - bjets_UParTAK4_L_pt_eta_flav
+    #  - bjets_UParTAK4_M_pt_eta_flav
+    #  - bjets_UParTAK4_T_pt_eta_flav
+    #  #- bjets_UParTAK4_XT_pt_eta_flav
+    #  #- bjets_UParTAK4_XXT_pt_eta_flav
+
+# B-tagging algorithms and working points
+jet_scale_factors:
+  btagSF:
+    '2022_preEE':
+      btagEfficiencyFile: 
+        btagDeepFlavB: "${config_dir:}/btag_efficiencies/btag_efficiencies_btagDeepFlavB_2022_preEE.json"
+        btagPNetB: "${config_dir:}/btag_efficiencies/btag_efficiencies_btagPNetB_2022_preEE.json"
+        btagRobustParTAK4B: "${config_dir:}/btag_efficiencies/btag_efficiencies_robustParticleTransformer_2022_preEE.json"
+      fixed_wp_name_map:
+        btagDeepFlavB: "deepJet"
+        btagPNetB: "particleNet"
+        btagRobustParTAK4B: "robustParticleTransformer"
+      multiple_wps:
+        btagRobustParTAK4B:
+          - L
+          - M
+          - T
+    '2022_postEE':
+      btagEfficiencyFile: 
+        btagDeepFlavB: "${config_dir:}/btag_efficiencies/btag_efficiencies_btagDeepFlavB_2022_postEE.json"
+        btagPNetB: "${config_dir:}/btag_efficiencies/btag_efficiencies_btagPNetB_2022_postEE.json"
+        btagRobustParTAK4B: "${config_dir:}/btag_efficiencies/btag_efficiencies_robustParticleTransformer_2022_postEE.json"
+      fixed_wp_name_map:
+        btagDeepFlavB: "deepJet"
+        btagPNetB: "particleNet"
+        btagRobustParTAK4B: "robustParticleTransformer"
+      multiple_wps:
+        btagRobustParTAK4B:
+          - L
+          - M
+          - T
+    '2023_preBPix':
+      btagEfficiencyFile: 
+        btagDeepFlavB: "${config_dir:}/btag_efficiencies/btag_efficiencies_btagDeepFlavB_2023_preBPix.json"
+        btagPNetB: "${config_dir:}/btag_efficiencies/btag_efficiencies_btagPNetB_2023_preBPix.json"
+        btagRobustParTAK4B: "${config_dir:}/btag_efficiencies/btag_efficiencies_robustParticleTransformer_2023_preBPix.json"
+      fixed_wp_name_map:
+        btagDeepFlavB: "deepJet"
+        btagPNetB: "particleNet"
+        btagRobustParTAK4B: "robustParticleTransformer"
+      multiple_wps:
+        btagRobustParTAK4B:
+          - L
+          - M
+          - T
+    '2023_postBPix':
+      btagEfficiencyFile: 
+        btagDeepFlavB: "${config_dir:}/btag_efficiencies/btag_efficiencies_btagDeepFlavB_2023_postBPix.json"
+        btagPNetB: "${config_dir:}/btag_efficiencies/btag_efficiencies_btagPNetB_2023_postBPix.json"
+        btagRobustParTAK4B: "${config_dir:}/btag_efficiencies/btag_efficiencies_robustParticleTransformer_2023_postBPix.json"
+      fixed_wp_name_map:
+        btagDeepFlavB: "deepJet"
+        btagPNetB: "particleNet"
+        btagRobustParTAK4B: "robustParticleTransformer"
+      multiple_wps:
+        btagRobustParTAK4B:
+          - L
+          - M
+          - T
+    '2024':
+      btagEfficiencyFile: 
+        btagUParTAK4B: "${config_dir:}/btag_efficiencies/btag_efficiencies_UParTAK4_2024.json"
+      fixed_wp_name_map:
+        btagUParTAK4B: "UParTAK4"
+      multiple_wps:
+        btagUParTAK4B:
+          - L
+          - M
+          - T
+
+
+#btagSF_calibration:
+#  '2022_preEE':
+#    file: "${config_dir:}/btag_efficiencies_LMT.json"
+#    name: btagSF_norm_correction
+#  '2022_postEE':
+#    file: "${config_dir:}/btag_efficiencies_LMT.json"
+#    name: btagSF_norm_correction
+
+btagging:
+  working_point:
+    '2022_preEE':
+      btagging_algorithm: btagRobustParTAK4B
+      btagging_WP:
+        L: 0.0849
+        M: 0.4319
+        T: 0.8482
+        XT: 0.9151
+        XXT: 0.9874
+    '2022_postEE':
+      btagging_algorithm: btagRobustParTAK4B
+      btagging_WP:
+        L: 0.0897
+        M: 0.451
+        T: 0.8604
+        XT: 0.9234
+        XXT: 0.9893
+    '2023_preBPix':
+      btagging_algorithm: btagRobustParTAK4B
+      btagging_WP:
+        L: 0.0681
+        M: 0.3487
+        T: 0.7969
+        XT: 0.8882
+        XXT: 0.9883
+    '2023_postBPix':
+      btagging_algorithm: btagRobustParTAK4B
+      btagging_WP:
+        L: 0.0683
+        M: 0.3494
+        T: 0.7994
+        XT: 0.8877
+        XXT: 0.9883
+    "2024":
+      reference:
+        btagging_WP: https://btv-wiki.docs.cern.ch/ScaleFactors/Run3Summer24/#ak4-b-tagging
+      btagging_algorithm: btagUParTAK4B
+      btagging_WP:
+        L: 0.0246
+        M: 0.1272
+        T: 0.4648
+        XT: 0.6298
+        XXT: 0.9739
+
+qg_tagging:
+  working_point:
+    '2022_preEE':
+      qg_tagging_algorithm: btagRobustParTAK4QG
+    '2022_postEE':
+      qg_tagging_algorithm: btagRobustParTAK4QG
+    '2023_preBPix':
+      qg_tagging_algorithm: btagRobustParTAK4QG
+    '2023_postBPix':
+      qg_tagging_algorithm: btagRobustParTAK4QG
+

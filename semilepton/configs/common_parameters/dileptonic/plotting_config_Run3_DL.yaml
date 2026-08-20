@@ -1,0 +1,81 @@
+plotting_style:
+  samples_groups:
+    ttB: 
+      - TTTo2L2Nu__ttb
+      - TTToLNu2Q__ttb
+      - TTTo2L2Nu__ttbb
+      - TTToLNu2Q__ttbb
+      - TTTo2L2Nu__tt2b
+      - TTToLNu2Q__tt2b
+      - TTTo2L2Nu__ttB
+      - TTToLNu2Q__ttB
+    ttC: 
+      - TTTo2L2Nu__ttC
+      - TTToLNu2Q__ttC
+    ttLF:
+      - TTTo2L2Nu__ttLF
+      - TTToLNu2Q__ttLF
+    # VV: 
+    #   - WWto2L2Nu
+    #   - ZZto2L2Nu
+    #   - WZto3LNu
+    Vjets:
+      - DYJetsToLL
+      - WtoLNu+jets
+    ttV: 
+      - TTZ-ZtoQQ
+      - TTNuNu
+      - TTLNu
+      - TTLL
+  
+    ttH:
+        - TTH_Hto2B
+        - TTHtoNon2B
+
+  # signal_samples:
+      # ttH: 1
+
+  labels_mc:
+    ttB : "tt+B"
+    ttC: "tt+C"
+    ttLF: "tt+LF"
+    Vjets: "V+jets"
+    ttV: "ttV"
+    # VV: "VV"
+    TWto2L2Nu: "single t"
+    # TTH_Hto2B: "ttH(bb)"
+
+  colors_mc:
+    ttB: CMS_red
+    ttC: CMS_dark_orange
+    ttLF: CMS_orange
+    Vjets: CMS_gray
+    ttV: CMS_beige
+    # VV: CMS_brown
+    TWto2L2Nu: CMS_blue
+    ttH: CMS_purple
+
+  opts_sig:
+    histtype: "step"
+    stack: false
+    flow: "sum"
+    edges: true
+    linestyle: solid
+    linewidth: 1
+
+  # exclude_samples:
+    # - DYJetsToLL
+    # - ttH
+
+  opts_mc:
+    histtype: "fill"
+    stack: true
+    flow: "sum"  # add underflow and overflow bin to first/last bin
+
+  opts_ylim:
+    datamc:
+      ylim_log:
+        lo: 0.1
+    systematics:
+      ylim_log:
+        lo: 0.1

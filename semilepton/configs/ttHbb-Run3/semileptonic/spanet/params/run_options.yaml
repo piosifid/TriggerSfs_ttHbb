@@ -1,0 +1,37 @@
+scaleout: 100
+chunksize: 100000
+walltime: "2:00:00"
+mem_per_worker: "4GB" # GB
+queue: "longlunch"
+tree-reduction: 5
+
+group-samples:
+#  signal:
+#    - "TTH_Hto2B"
+#    - "TTHtoNon2B"
+#  TTbbDileptonic:
+#    - "TTTo2L2Nu"
+#  TTbbSemiLeptonic:
+#    - "TTToLNu2Q"
+#  MinorBkg:
+#    - "SingleTop"
+#    - "WJetsToLNu"
+#  DATA:
+#    - "DATA_EGamma"
+#    - "DATA_SingleMuon"
+  TTV:
+    - "TTLL_ML_to50"
+    - "TTLL_ML_50"
+    - "TTNuNu"
+    - "TTLNu"
+    - "TTZ"
+  Vjets:
+    - "WJetsToLNu"
+    - "DYJetsToLL"
+  SingleTop:
+    - "TWminus"
+    - "TWplus"
+  VV:
+    - "ZZ"
+    - "WW"
+    - "WZ"

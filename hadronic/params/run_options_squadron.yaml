@@ -1,0 +1,8 @@
+scaleout: 2
+chunksize: 400000
+walltime: "2:00:00"
+mem-per-worker: "1GB" # GB
+queue: "work"
+qos: "medium"
+tree-reduction: 5
+dask-scheduler-port: 8786

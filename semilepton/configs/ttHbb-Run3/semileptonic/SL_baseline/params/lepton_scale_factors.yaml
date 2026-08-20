@@ -1,0 +1,94 @@
+lepton_scale_factors:
+  ####################################################################################################
+  electron_sf:
+    # in PocketCoffea by convention the cleaned collection are called *Good
+    collection: ElectronGood
+      
+    id: 
+    # mapping of the electron id working point of NanoAOD 
+    # to the name of the corresponding scale factors
+    # in the correction set provided by EGM 
+      mvaIso_WP80: wp80iso
+      mvaIso_WP90: wp90iso
+      mvaNoIso_WP80: wp80noiso
+      mvaNoIso_WP90: wp90noiso
+      mvaFall17V2Iso_WP80: wp80iso
+      mvaFall17V2Iso_WP90: wp90iso
+      mvaFall17V2noIso_WP80: wp80noiso
+      mvaFall17V2noIso_WP90: wp90noiso
+
+    era_mapping:
+      # this is needed because the correction set provided by EGM
+      # have a fixed set of era labels, different from ours
+      "2022_preEE": 
+        id: "2022Re-recoBCD"
+        reco: "2022Re-recoBCD"
+        trigger: "2022Re-recoBCD"
+      "2022_postEE": 
+        id: "2022Re-recoE+PromptFG"
+        reco: "2022Re-recoE+PromptFG"
+        trigger: "2022Re-recoE+PromptFG"
+      "2023_preBPix": 
+        id: "2023PromptC"
+        reco: "2023PromptC"
+        trigger: "2023PromptC"
+      "2023_postBPix": 
+        id: "2023PromptD"
+        reco: "2023PromptD"
+        trigger: "2023PromptD"
+      "2024": 
+        id: "2024"
+        reco: "2024Prompt"
+        #trigger: "2024Prompt"
+    
+    scale_and_smearing:      
+      apply: 
+        '2022_preEE': True
+        '2022_postEE': True
+        '2023_preBPix': True
+        '2023_postBPix': True
+        '2024': True 
+    
+    trigger_sf:
+      2022_preEE:
+        2022_preEE:
+        name: Electron-HLT-SF
+        file: /cvmfs/cms.cern.ch/rsync/cms-nanoAOD/jsonpog-integration/POG/EGM/2022_Summer22/electronHlt.json.gz
+        path: HLT_SF_Ele30_MVAiso80ID
+      2022_postEE:
+        name: Electron-HLT-SF
+        file: /cvmfs/cms.cern.ch/rsync/cms-nanoAOD/jsonpog-integration/POG/EGM/2022_Summer22EE/electronHlt.json.gz
+        path: HLT_SF_Ele30_MVAiso80ID
+      2023_preBPix:
+        name: Electron-HLT-SF
+        file: /cvmfs/cms.cern.ch/rsync/cms-nanoAOD/jsonpog-integration/POG/EGM/2023_Summer23/electronHlt.json.gz
+        path: HLT_SF_Ele30_MVAiso80ID
+      2023_postBPix:
+        name: Electron-HLT-SF
+        file: /cvmfs/cms.cern.ch/rsync/cms-nanoAOD/jsonpog-integration/POG/EGM/2023_Summer23BPix/electronHlt.json.gz
+        path: HLT_SF_Ele30_MVAiso80ID
+
+  muon_sf:
+    # in PocketCoffea by convention the cleaned collection are called *Good
+    collection: MuonGood
+    
+    sf_name:
+      '2022_preEE':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_LoosePFIso_DEN_TightID
+          trigger: NUM_IsoMu24_DEN_CutBasedIdTight_and_PFIsoTight
+
+      '2022_postEE':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_LoosePFIso_DEN_TightID
+          trigger: NUM_IsoMu24_DEN_CutBasedIdTight_and_PFIsoTight
+      
+      '2023_preBPix':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_LoosePFIso_DEN_TightID
+          trigger: NUM_IsoMu24_DEN_CutBasedIdTight_and_PFIsoTight
+
+      '2023_postBPix':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_LoosePFIso_DEN_TightID
+          trigger: NUM_IsoMu24_DEN_CutBasedIdTight_and_PFIsoTight

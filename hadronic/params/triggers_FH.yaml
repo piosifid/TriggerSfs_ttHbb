@@ -1,0 +1,90 @@
+HLT_triggers:
+  "2022_preEE":
+    6jet_32:
+    - PFHT400_SixPFJet32
+    6jet_36:
+    - PFHT450_SixPFJet36
+    6jet_1b_deepcsv:
+    - PFHT450_SixPFJet36_PFBTagDeepCSV_1p59
+    6jet_2b_deepcsv:
+    - PFHT400_SixPFJet32_DoublePFBTagDeepCSV_2p94
+    6jet_1b_deepjet:
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    6jet_2b_deepjet:
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    PFHT1050:
+    - PFHT1050
+    4jet_3b_deepjet:
+      - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    4jet_3b_deepcsv:
+      - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepCSV_4p5
+    #6jet_2b_pnet:
+    #  - PFHT400_SixPFJet32_PNet2BTagMean0p50
+    #4jet_2b_pnet:
+    #  - PFHT250_QuadPFJet25_PNet2BTagMean0p55
+  "2022_postEE":
+    6jet_32:
+    - PFHT400_SixPFJet32
+    6jet_36:
+    - PFHT450_SixPFJet36
+    6jet_1b_deepcsv:
+    - PFHT450_SixPFJet36_PFBTagDeepCSV_1p59
+    6jet_2b_deepcsv:
+    - PFHT400_SixPFJet32_DoublePFBTagDeepCSV_2p94
+    6jet_1b_deepjet:
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    6jet_2b_deepjet:
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    PFHT1050:
+    - PFHT1050
+    4jet_3b_deepjet:
+      - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    4jet_3b_deepcsv:
+      - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepCSV_4p5
+    #6jet_2b_pnet:
+    #  - PFHT400_SixPFJet32_PNet2BTagMean0p50
+    #4jet_2b_pnet:
+    #  - PFHT250_QuadPFJet25_PNet2BTagMean0p55
+  "2023_preBPix":
+    4jet_2b_pnet:
+      - PFHT280_QuadPFJet30_PNet2BTagMean0p55
+
+  "2024":
+    6jet_32:
+    - PFHT400_SixPFJet32
+    6jet_36:
+    - PFHT450_SixPFJet36
+    6jet_1b_pnet:
+    - PFHT450_SixPFJet36_PNetBTag0p35
+    6jet_2b_pnet:
+    - PFHT400_SixPFJet32_PNet2BTagMean0p50
+    PFHT1050:
+    - PFHT1050
+    4jet_3b_deepjet:
+      - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    4jet_3b_pnet_2p0:
+      - PFHT330PT30_QuadPFJet_75_60_45_40_PNet3BTag_2p0
+    4jet_3b_pnet_4p3:
+      - PFHT330PT30_QuadPFJet_75_60_45_40_PNet3BTag_4p3
+    #4jet_2b_pnet:
+    #  - PFHT250_QuadPFJet25_PNet2BTagMean0p55
+    4jet_2b_pnet_ht250_jet25:
+      - PFHT250_QuadPFJet25_PNet2BTagMean0p55
+    4jet_2b_pnet_ht250_jet30:
+      - PFHT250_QuadPFJet30_PNet2BTagMean0p55
+    4jet_2b_pnet_ht280_jet30_0p55:
+      - PFHT280_QuadPFJet30_PNet2BTagMean0p55
+    4jet_2b_pnet_ht280_jet30_0p60:
+      - PFHT280_QuadPFJet30_PNet2BTagMean0p60
+    4jet_2b_pnet_ht280_jet35_0p60:
+      - PFHT280_QuadPFJet35_PNet2BTagMean0p60
+    4jet_2b_pnet_ht340:
+      - PFHT340_QuadPFJet70_50_40_40_PNet2BTagMean0p70
+    5jet_2b_pnet_4p3:
+      - PFHT400_FivePFJet_120_120_60_30_30_PNet2BTag_4p3
+    5jet_2b_pnet_5p6:
+      - PFHT400_FivePFJet_120_120_60_30_30_PNet2BTag_5p6
+    
+    
+    
+

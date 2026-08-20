@@ -1,0 +1,27 @@
+btagSF_calibration:
+  2022_preEE:
+    name: btagSF_norm_correction
+    file: "${config_dir:}/sf_calibration/btagSF_calibrationSF_2022_preEE.json"
+  2022_postEE:
+    name: btagSF_norm_correction
+    file: "${config_dir:}/sf_calibration/btagSF_calibrationSF_2022_postEE.json"
+  2023_preBPix:
+    name: btagSF_norm_correction
+    file: "${config_dir:}/sf_calibration/btagSF_calibrationSF_2023_preBPix.json"
+  2023_postBPix:
+    name: btagSF_norm_correction
+    file: "${config_dir:}/sf_calibration/btagSF_calibrationSF_2023_postBPix.json"
+
+#btagSF_calibration_ttsplit:
+#  2016_PreVFP:
+#    name: btagSF_norm_correction
+#    file: "${config_dir:}/sf_calibration/ttbarsplit/btagSF_calibrationSF_2016_PostVFP.json"
+#  2016_PostVFP:
+#    name: btagSF_norm_correction
+#    file: "${config_dir:}/sf_calibration/ttbarsplit/btagSF_calibrationSF_2016_PreVFP.json"
+#  '2017':
+#    name: btagSF_norm_correction
+#    file: "${config_dir:}/sf_calibration/ttbarsplit/btagSF_calibrationSF_2017.json"
+#  '2018':
+#    name: btagSF_norm_correction
+#    file: "${config_dir:}/sf_calibration/ttbarsplit/btagSF_calibrationSF_2018.json"

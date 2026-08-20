@@ -1,0 +1,24 @@
+scaleout: 100
+chunksize: 100000
+walltime: "12:00:00"
+mem_per_worker: "4GB" # GB
+queue: "standard"
+tree-reduction: 5
+
+group-samples:
+  TTV:
+    - "TTLL_ML_to50"
+    - "TTLL_ML_50"
+    - "TTNuNu"
+    - "TTLNu"
+    - "TTZ"
+  Vjets:
+    - "WJetsToLNu"
+    - "DYJetsToLL"
+  SingleTop:
+    - "TWminus"
+    - "TWplus"
+  VV:
+    - "ZZ"
+    - "WW"
+    - "WZ"

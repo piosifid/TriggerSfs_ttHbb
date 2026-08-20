@@ -1,0 +1,71 @@
+object_preselection:
+  Muon:
+    pt: 15.0
+    eta: 2.4
+    # isoFlag: 4 
+    iso: 0.4
+    sip3d: 8.0
+    dxy: 0.05
+    dz: 0.1
+    base_id: tightId #mediumId
+    id:
+      2022_preEE: mvaTTH_redo 
+      2022_postEE: mvaTTH_redo
+      2023_preBPix: mvaTTH_redo
+      2023_postBPix: mvaTTH_redo
+      "2024": promptMVA
+    mva_wp:
+      2022_preEE: 0.64
+      2022_postEE: 0.64
+      2023_preBPix: 0.64  
+      2023_postBPix: 0.64
+      "2024": 0.64
+    btag_cut:
+      2022_preEE: 0.3086
+      2022_postEE: 0.3196
+      2023_preBPix: 0.2431
+      2023_postBPix: 0.2435 
+      "2024": 999.
+
+  Electron:
+    pt: 15.0
+    eta: 2.5 
+    iso: 0.4  #only used for mvaTTH 
+    sip3d: 8.0  #only used for mvaTTH
+    lostHits: 1  #only used for mvaTTH
+    dxy: 0.05  #only used for mvaTTH
+    dz: 0.1    #only used for mvaTTH
+    veto_wp: 1 # passing veto cutbased ID 
+    id:
+      2022_preEE: mvaTTH_redo 
+      2022_postEE: mvaTTH_redo
+      2023_preBPix: mvaTTH_redo
+      2023_postBPix: mvaTTH_redo
+      '2024': promptMVA
+    mva_wp:
+      2022_preEE: 0.9
+      2022_postEE: 0.9
+      2023_preBPix: 0.9
+      2023_postBPix: 0.9
+      "2024": 0.9 
+    btag_cut:
+      2022_preEE: 0.3086
+      2022_postEE: 0.3196
+      2023_preBPix: 0.2431
+      2023_postBPix: 0.2435 
+      "2024": 999.
+
+
+  Jet:
+    dr_lepton: 0.4
+    pt: 30.0
+    eta: 2.4
+    jetId: 6 #tight:2; tightlepVeto:6
+    btag: 
+      wp: M
+
+# ref for mvaTTH preselections: 
+# https://indico.cern.ch/event/1594081/contributions/6779506/attachments/3169648/5634380/EGammaNov07.pdf
+# https://indico.cern.ch/event/1351304/contributions/5688794/attachments/2765665/4817340/CarlosVico_Muon_mvaTTH_24nov2023.pdf#page=6
+# For 2022-2023 we are recomputing on the fly the promptMVA value and using the SF from single-top tchannel analysis CMS AN-25-050
+# For 2024 we use the centrally provided SF from muon and EGM. For 2024 we don't apply any btag cut at the moment, since we don't have the SF for that selection ( to be understood better).

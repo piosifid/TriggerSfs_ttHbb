@@ -1,0 +1,5 @@
+pileupJSONfiles:
+  "2024":
+    file: "${config_dir:}/common_config/common_parameters/dileptonic/puWeights_2024.json.gz"
+    name: Collisions2024_378981_386951_GoldenJson
+

@@ -1,0 +1,6 @@
+ml_models:
+  spanet:
+    file: /eos/user/m/mmarcheg/ttHbb/run3/fullyhadronic/models/classifier_btag_TML/version_0/spanet.onnx
+    event_file: /eos/user/m/mmarcheg/ttHbb/run3/fullyhadronic/models/classifier_btag_TML/version_0/event.yaml
+    output_names:
+      - "EVENT/signal"

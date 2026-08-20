@@ -1,0 +1,60 @@
+btag_efficiency:
+  sample_groups:
+    "ttH" :
+      - TTH_Hto2B
+      - TTHtoNon2B
+    "ttbar" :  
+      - TTTo2L2Nu
+      - TTToLNu2Q__ttB
+      - TTToLNu2Q__ttC
+      - TTToLNu2Q__ttLF
+      - TTBBtoLNu2Q_4FS__ttB
+      - TTBBtoLNu2Q_4FS__ttC
+      - TTBBtoLNu2Q_4FS__ttL
+      - TTLL_ML_to50
+      - TTLL_ML_50
+      - TTNuNu
+      - TTLNu
+      - TTZ
+    "singletop":
+      - TWplus
+      - TWminus
+      - TBbarQ_t-channel
+      - TbarBQ_t-channe
+      - TBbarLNuB_s-channel
+      - TbarBLNuB_s-channel
+    "Vjets" : 
+      - WJetsToLNu
+      - ZZ
+      - WW
+      - WZ
+      - DYto2L
+      - DYto2L-2Jets_MLL-10to50
+      - DYto2L-2Jets_MLL-50"
+
+  bjet_hists:
+    btagDeepFlavB:
+      - bjets_deepJet_L_pt_eta_flav
+      - bjets_deepJet_M_pt_eta_flav
+      - bjets_deepJet_T_pt_eta_flav
+      #- bjets_deepJet_XT_pt_eta_flav
+      #- bjets_deepJet_XXT_pt_eta_flav
+    btagPNetB:
+      - bjets_particleNet_L_pt_eta_flav
+      - bjets_particleNet_M_pt_eta_flav
+      - bjets_particleNet_T_pt_eta_flav
+      #- bjets_particleNet_XT_pt_eta_flav
+      #- bjets_particleNet_XXT_pt_eta_flav
+    btagRobustParTAK4B:
+      - bjets_robustParticleTransformer_L_pt_eta_flav
+      - bjets_robustParticleTransformer_M_pt_eta_flav
+      - bjets_robustParticleTransformer_T_pt_eta_flav
+      #- bjets_robustParticleTransformer_XT_pt_eta_flav
+      #- bjets_robustParticleTransformer_XXT_pt_eta_flav
+    UParTAK4:
+      - bjets_UParTAK4_L_pt_eta_flav
+      - bjets_UParTAK4_M_pt_eta_flav
+      - bjets_UParTAK4_T_pt_eta_flav
+      #- bjets_UParTAK4_XT_pt_eta_flav
+      #- bjets_UParTAK4_XXT_pt_eta_flav
+    

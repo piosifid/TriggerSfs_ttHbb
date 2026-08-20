@@ -1,0 +1,88 @@
+{
+  "DATA_JetMET0": {
+    "sample": "DATA_JetMET0",
+    "json_output": "datasets/DATA_JetMET.json",
+    "files": [
+      {
+        "das_names": [
+          "/JetMET0/Run2023C-19Dec2023-v1/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2023_preBPix",
+          "isMC": false,
+          "primaryDataset": "JetMET0",
+          "era": "C"
+        }
+      },
+      {
+        "das_names": [
+          "/JetMET0/Run2023D-19Dec2023-v1/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2023_postBPix",
+          "isMC": false,
+          "primaryDataset": "JetMET0",
+          "era": "D"
+        }
+      }
+    ]
+  },
+  "DATA_JetMET1": {
+    "sample": "DATA_JetMET1",
+    "json_output": "datasets/DATA_JetMET.json",
+    "files": [
+      {
+        "das_names": [
+          "/JetMET1/Run2023C-19Dec2023-v1/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2023_preBPix",
+          "isMC": false,
+          "primaryDataset": "JetMET1",
+          "era": "C"
+        }
+      },
+      {
+        "das_names": [
+          "/JetMET1/Run2023D-19Dec2023-v1/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2023_postBPix",
+          "isMC": false,
+          "primaryDataset": "JetMET1",
+          "era": "D"
+        }
+      }
+    ]
+  },
+  "DATA_ParkingHH": {
+    "sample": "DATA_ParkingHH",
+    "json_output": "datasets/DATA_ParkingHH.json",
+    "files": [
+      {
+        "das_names": [
+          "/ParkingHH/Run2023C-22Sep2023_v3-v1/NANOAOD",
+          "/ParkingHH/Run2023C-22Sep2023_v4-v1/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2023_preBPix",
+          "isMC": false,
+          "primaryDataset": "ParkingHH",
+          "era": "C"
+        }
+      },
+      {
+        "das_names": [
+          "/ParkingHH/Run2023D-22Sep2023_v1-v1/NANOAOD",
+          "/ParkingHH/Run2023D-22Sep2023_v2-v1/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2023_postBPix",
+          "isMC": false,
+          "primaryDataset": "ParkingHH",
+          "era": "D"
+        }
+      }
+    ]
+  }
+}

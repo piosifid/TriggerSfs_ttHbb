@@ -1,0 +1,39 @@
+plotting_style:
+  labels_mc:
+    TTToSemiLeptonic: "$t\\bar{t}$ Semileptonic (5FS)"
+    TTbbSemiLeptonic: "$t\\bar{t}$ Semileptonic (4FS)"
+    TTTo2L2Nu : "$t\\bar{t}$ Dilepton"
+    SingleTop : "Single t"
+    WJetsToLNu_HT : "W+jets"
+    ttHTobb: "$t\\bar{t}H$"
+
+  colors_mc:
+    ttHTobb: CMS_red
+    TTbbSemiLeptonic: CMS_orange
+    TTToSemiLeptonic: CMS_blue
+    TTTo2L2Nu: CMS_brown
+    SingleTop: CMS_gray
+    WJetsToLNu_HT: CMS_purple
+
+#  exclude_samples:
+#    - ttHTobb_ttToSemiLep
+#    - TTToSemiLeptonic__TTToSemiLeptonic_tt+B
+#    - TTbbSemiLeptonic__TTbbSemiLeptonic_tt+LF
+#    - TTbbSemiLeptonic__TTbbSemiLeptonic_tt+C
+
+#  rescale_samples:
+#    TTbbSemiLeptonic__TTbbSemiLeptonic_tt+B: 0.7465542103437566
+
+#  opts_sig:
+#    histtype: "step"
+#    stack: false
+#    flow: "sum"
+#    edges: true
+#    linestyle: solid
+#    linewidth: 1
+#
+#  blind_hists:
+#    categories: [semilep, SR, 4jSR, 5jSR, '>=6jSR']
+#    histograms:
+#      spanet_tthbb_transformed: [0.6, 1.0]
+#      spanet_tthbb: [0.6, 1.0]

@@ -1,0 +1,130 @@
+{   
+    "DYto2L-PtLL_100_200_1J": {
+        "sample": "DYto2L",
+        "json_output"    : "dytoll_datasets.json",
+        "description": "Cross-section taken from XSDB",
+        "files": [
+            { 
+				"das_names": ["/DYto2L-2Jets_Bin-1J-MLL-50-PTLL-40to100_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2024",
+                    "isMC": true,
+                    "part": "PtLL_100_200_1J",
+                    "xsec": 45.42	
+                }
+            }
+        ]
+    },
+    "DYto2L-PtLL_100_200_2J": {
+        "sample": "DYto2L",
+        "json_output"    : "dytoll_datasets.json",
+        "description": "Cross-section taken from XSDB",
+        "files": [
+            { 
+				"das_names": ["/DYto2L-2Jets_Bin-2J-MLL-50-PTLL-100to200_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2024",
+                    "isMC": true,
+                    "part": "PtLL_100_200_2J",
+                    "xsec": 51.68	
+                }
+            }
+        ]
+    },
+    "DYto2L-PtLL_200_400_1J": {
+        "sample": "DYto2L",
+        "json_output"    : "dytoll_datasets.json",
+        "description": "Cross-section taken from XSDB",
+        "files": [
+            { 
+				"das_names": ["/DYto2L-2Jets_Bin-1J-MLL-50-PTLL-200to400_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2024",
+                    "isMC": true,
+                    "part": "PtLL_200_400_1J",
+                    "xsec": 3.382
+                }
+            }
+        ]
+    },
+    "DYto2L-PtLL_200_400_2J": {
+        "sample": "DYto2L",
+        "json_output"    : "dytoll_datasets.json",
+        "description": "Cross-section taken from XSDB",
+        "files": [
+            { 
+				"das_names": ["/DYto2L-2Jets_Bin-2J-MLL-50-PTLL-200to400_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2024",
+                    "isMC": true,
+                    "part": "PtLL_200_400_2J",
+                    "xsec": 7.159	
+                }
+            }
+        ]
+    },
+    "DYto2L-PtLL_400_600_1J": {
+        "sample": "DYto2L",
+        "json_output"    : "dytoll_datasets.json",
+        "description": "Cross-section taken from XSDB",
+        "files": [
+            { 
+				"das_names": ["/DYto2L-2Jets_Bin-1J-MLL-50-PTLL-400to600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2024",
+                    "isMC": true,
+                    "part": "PtLL_400_600_1J",
+                    "xsec": 0.1162
+                }
+            }
+        ]
+    },
+    "DYto2L-PtLL_400_600_2J": {
+        "sample": "DYto2L",
+        "json_output"    : "dytoll_datasets.json",
+        "description": "Cross-section taken from XSDB: temporary",
+        "files": [
+            { 
+				"das_names": ["/DYto2L-2Jets_Bin-2J-MLL-50-PTLL-400to600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2024",
+                    "isMC": true,
+                    "part": "PtLL_400_600_2J",
+                    "xsec": 0.1162
+                }
+            }
+        ]
+    },
+    "DYto2L-PtLL_600_1J": {
+        "sample": "DYto2L",
+        "json_output"    : "dytoll_datasets.json",
+        "description": "Cross-section taken from XSDB: temporary",
+        "files": [
+            { 
+				"das_names": ["/DYto2L-2Jets_Bin-1J-MLL-50-PTLL-600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2024",
+                    "isMC": true,
+                    "part": "PtLL_600_1J",
+                    "xsec": 0.1162	
+                }
+            }
+        ]
+    },
+    "DYto2L-PtLL_600_2J": {
+        "sample": "DYto2L",
+        "json_output"    : "dytoll_datasets.json",
+        "description": "Cross-section taken from XSDB: temporary",
+        "files": [
+            { 
+				"das_names": ["/DYto2L-2Jets_Bin-2J-MLL-50-PTLL-600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2024",
+                    "isMC": true,
+                    "part": "PtLL_600_2J",
+                    "xsec": 0.1162	
+                }
+            }
+        ]
+    }
+}

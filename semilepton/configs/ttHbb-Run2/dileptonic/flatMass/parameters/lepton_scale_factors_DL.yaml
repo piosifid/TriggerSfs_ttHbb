@@ -1,0 +1,64 @@
+
+lepton_scale_factors:
+  ####################################################################################################
+  electron_sf:
+    apply_ele_scale_and_smearing: 
+      '2016_PreVFP': False
+      '2016_PostVFP': False
+      '2017': False
+      '2018': False
+      '2022_preEE': True
+      '2022_postEE': True
+      '2023_preBPix': False
+      '2023_postBPix': False
+
+  muon_sf:
+    sf_name:
+      '2016_PreVFP':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_TightRelIso_DEN_TightIDandIPCut
+
+      '2016_PostVFP':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_TightRelIso_DEN_TightIDandIPCut
+
+      '2017':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_TightRelIso_DEN_TightIDandIPCut
+
+      '2018':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_TightRelIso_DEN_TightIDandIPCut
+
+      '2022_preEE':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_TightPFIso_DEN_TightID
+          # trigger: NUM_IsoMu24_DEN_CutBasedIdTight_and_PFIsoTight
+
+      '2022_postEE':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_TightPFIso_DEN_TightID
+          # trigger: NUM_IsoMu24_DEN_CutBasedIdTight_and_PFIsoTight
+
+      '2023_preBPix':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_TightPFIso_DEN_TightID
+          
+      '2023_postBPix':
+          id: NUM_TightID_DEN_TrackerMuons
+          iso: NUM_TightPFIso_DEN_TightID
+  
+  trigger_sf_DL:
+    name: SF_Nominal_2D_Pt
+    JSONfiles:
+      '2022_preEE':
+        file: "${config_dir:}/common_config/common_parameters/dileptonic/Trigger_SF_DL/Trigger_SF_DL_2D_Pt_2022_preEE.json"
+
+      '2022_postEE':
+        file: "${config_dir:}/common_config/common_parameters/dileptonic/Trigger_SF_DL/Trigger_SF_DL_2D_Pt_2022_postEE.json"
+
+      '2023_preBPix':
+        file: None
+
+      '2023_postBPix':
+        file: None

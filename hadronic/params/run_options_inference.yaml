@@ -1,0 +1,23 @@
+scaleout: 200
+chunksize: 20000
+walltime: "8:00:00"
+cores-per-worker: 1
+mem-per-worker: "8GB" # GB
+disk-per-worker: "4GB"
+worker-image: /cvmfs/unpacked.cern.ch/gitlab-registry.cern.ch/cms-analysis/general/pocketcoffea:lxplus-el9-latest
+death-timeout: "3600"
+queue: "workday"
+tree-reduction: 5
+dask-scheduler-port: 8786
+adaptive: false
+performance-report: true
+custom-setup-commands: null
+conda-env: false
+local-virtualenv: false
+ml_models:
+  spanet:
+    model_file: /eos/user/m/mmarcheg/ttHbb/run3/fullyhadronic/models/classifier_btag_TML/version_0/spanet.onnx
+    event_file: /eos/user/m/mmarcheg/ttHbb/run3/fullyhadronic/models/classifier_btag_TML/version_0/event.yaml
+    n_jets_max: 16
+    output_names:
+      - "EVENT/signal"

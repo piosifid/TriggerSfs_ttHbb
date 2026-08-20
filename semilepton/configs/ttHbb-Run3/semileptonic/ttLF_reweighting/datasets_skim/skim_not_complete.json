@@ -1,0 +1,179 @@
+{
+  "DATA_EGamma_2022_postEE_EraE": {
+    "metadata": {
+      "das_names": "['/EGamma/Run2022E-22Sep2023-v1/NANOAOD']",
+      "sample": "DATA_EGamma",
+      "year": "2022_postEE",
+      "isMC": "False",
+      "era": "E",
+      "nevents": "461687",
+      "size": "453257032",
+      "isSkim": "True",
+      "skim_efficiency": "0.0031057659458613492"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/DATA_EGamma_2022_postEE_EraE/DATA_EGamma_2022_postEE_EraE_1.root",
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/DATA_EGamma_2022_postEE_EraE/DATA_EGamma_2022_postEE_EraE_2.root"
+    ]
+  },
+  "SingleTop_2022_postEE": {
+    "metadata": {
+      "das_names": "['/TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM']",
+      "sample": "SingleTop",
+      "year": "2022_postEE",
+      "isMC": "True",
+      "xsec": "11.9686",
+      "nevents": "1132114",
+      "size": "2303012737",
+      "isSkim": "True",
+      "skim_efficiency": "0.068671261192986",
+      "skim_rescale_genweights": "14.562389"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/SingleTop_2022_postEE/SingleTop_2022_postEE_1.root",
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/SingleTop_2022_postEE/SingleTop_2022_postEE_2.root",
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/SingleTop_2022_postEE/SingleTop_2022_postEE_3.root"
+    ]
+  },
+  "SingleTop_2022_preEE": {
+    "metadata": {
+      "das_names": "['/TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM']",
+      "sample": "SingleTop",
+      "year": "2022_preEE",
+      "isMC": "True",
+      "xsec": "11.9686",
+      "nevents": "310386",
+      "size": "647099097",
+      "isSkim": "True",
+      "skim_efficiency": "0.0710840136888702",
+      "skim_rescale_genweights": "14.06804"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/SingleTop_2022_preEE/SingleTop_2022_preEE_1.root"
+    ]
+  },
+  "SingleTop_2023_preBPix": {
+    "metadata": {
+      "das_names": "['/TWminustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v2/NANOAODSIM']",
+      "sample": "SingleTop",
+      "year": "2023_preBPix",
+      "isMC": "True",
+      "xsec": "11.9686",
+      "nevents": "712479",
+      "size": "1495917157",
+      "isSkim": "True",
+      "skim_efficiency": "0.07382997031792278",
+      "skim_rescale_genweights": "13.545104"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/SingleTop_2023_preBPix/SingleTop_2023_preBPix_1.root",
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/SingleTop_2023_preBPix/SingleTop_2023_preBPix_2.root"
+    ]
+  },
+  "SingleTop_2023_postBPix": {
+    "metadata": {
+      "das_names": "['/TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v6-v2/NANOAODSIM']",
+      "sample": "SingleTop",
+      "year": "2023_postBPix",
+      "isMC": "True",
+      "xsec": "11.9686",
+      "nevents": "377189",
+      "size": "788856016",
+      "isSkim": "True",
+      "skim_efficiency": "0.07284649008538469",
+      "skim_rescale_genweights": "13.728512"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/SingleTop_2023_postBPix/SingleTop_2023_postBPix_1.root"
+    ]
+  },
+  "WJetsToLNu_2022_preEE": {
+    "metadata": {
+      "das_names": "['/WtoLNu-4Jets_TuneCP5_13p6TeV_madgraphMLM-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM']",
+      "sample": "WJetsToLNu",
+      "year": "2022_preEE",
+      "isMC": "True",
+      "xsec": "18051.6",
+      "nevents": "8541",
+      "size": "8933544",
+      "isSkim": "True",
+      "skim_efficiency": "0.00010046000118185469",
+      "skim_rescale_genweights": "9943.212"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/WJetsToLNu_2022_preEE/WJetsToLNu_2022_preEE_1.root"
+    ]
+  },
+  "WJetsToLNu_2022_postEE": {
+    "metadata": {
+      "das_names": "['/WtoLNu-4Jets_TuneCP5_13p6TeV_madgraphMLM-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM']",
+      "sample": "WJetsToLNu",
+      "year": "2022_postEE",
+      "isMC": "True",
+      "xsec": "18051.6",
+      "nevents": "31957",
+      "size": "32791693",
+      "isSkim": "True",
+      "skim_efficiency": "9.389206869747462e-05",
+      "skim_rescale_genweights": "10647.844"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/WJetsToLNu_2022_postEE/WJetsToLNu_2022_postEE_1.root",
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/WJetsToLNu_2022_postEE/WJetsToLNu_2022_postEE_2.root"
+    ]
+  },
+  "WJetsToLNu_2023_preBPix": {
+    "metadata": {
+      "das_names": "['/WtoLNu-4Jets_TuneCP5_13p6TeV_madgraphMLM-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v3/NANOAODSIM']",
+      "sample": "WJetsToLNu",
+      "year": "2023_preBPix",
+      "isMC": "True",
+      "xsec": "18051.6",
+      "nevents": "25620",
+      "size": "27365212",
+      "isSkim": "True",
+      "skim_efficiency": "0.00013484026008065152",
+      "skim_rescale_genweights": "7416.0435"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/WJetsToLNu_2023_preBPix/WJetsToLNu_2023_preBPix_1.root",
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/WJetsToLNu_2023_preBPix/WJetsToLNu_2023_preBPix_2.root"
+    ]
+  },
+  "WJetsToLNu_2023_postBPix": {
+    "metadata": {
+      "das_names": "['/WtoLNu-4Jets_TuneCP5_13p6TeV_madgraphMLM-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM']",
+      "sample": "WJetsToLNu",
+      "year": "2023_postBPix",
+      "isMC": "True",
+      "xsec": "18051.6",
+      "nevents": "12577",
+      "size": "13445284",
+      "isSkim": "True",
+      "skim_efficiency": "0.00013332184244701603",
+      "skim_rescale_genweights": "7499.9893"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/WJetsToLNu_2023_postBPix/WJetsToLNu_2023_postBPix_1.root"
+    ]
+  },
+  "DATA_EGamma_2022_postEE_EraF": {
+    "metadata": {
+      "das_names": "['/EGamma/Run2022F-22Sep2023-v1/NANOAOD']",
+      "sample": "DATA_EGamma",
+      "year": "2022_postEE",
+      "isMC": "False",
+      "era": "F",
+      "nevents": "1473533",
+      "size": "1455716133",
+      "isSkim": "True",
+      "skim_efficiency": "0.0031731650594462846"
+    },
+    "files": [
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/DATA_EGamma_2022_postEE_EraF/DATA_EGamma_2022_postEE_EraF_1.root",
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/DATA_EGamma_2022_postEE_EraF/DATA_EGamma_2022_postEE_EraF_2.root",
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/DATA_EGamma_2022_postEE_EraF/DATA_EGamma_2022_postEE_EraF_3.root",
+      "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/ttHbb/Run3_semileptonic_skim_hadd/DATA_EGamma_2022_postEE_EraF/DATA_EGamma_2022_postEE_EraF_4.root"
+    ]
+  }
+}

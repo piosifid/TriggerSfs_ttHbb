@@ -1,0 +1,2 @@
+#pocket-coffea run --cfg config_ntuples_2022_2023.py -e dask@lxplus --process-separately -o /eos/user/m/mmarcheg/ttHbb/run3/fullyhadronic/ntuples/multiple_wp_LMT_PuppiMET_2022_2023 -ro params/run_options.yaml
+pocket-coffea run --cfg config_ntuples_2024.py -e dask@lxplus --process-separately -o /eos/user/m/mmarcheg/ttHbb/run3/fullyhadronic/ntuples/multiple_wp_LMT_bychannel_2024 -ro params/run_options.yaml

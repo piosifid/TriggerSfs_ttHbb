@@ -1,0 +1,53 @@
+sample_groups:
+  ttH:
+    - TTH_Hto2B
+  "ttH_nonbb":
+    - TTHtoNon2B
+  "QCD":
+    - QCD
+  ttB:
+    - TTBBtoLNu2Q_4FS__ttB
+    - TTBBto4Q_4FS__ttB
+  ttC:
+    - TTtoLNu2Q__ttC
+    - TTto4Q__ttC
+  ttLF:
+    - TTtoLNu2Q__ttLF
+    - TTto4Q__ttLF
+  singletop:
+    - singletop
+  TTV:
+    - TTV
+  VJets:
+    - VJets
+
+btag_algorithm:
+  2022_preEE: robustParticleTransformer
+  2022_postEE: robustParticleTransformer
+  2023_preBPix: robustParticleTransformer
+  2023_postBPix: robustParticleTransformer
+  '2024': UParTAK4
+
+bjet_hists:
+  robustParticleTransformer:
+    L: bjets_robustParticleTransformer_L_pt_eta_flav_nb
+    M: bjets_robustParticleTransformer_M_pt_eta_flav_nb
+    T: bjets_robustParticleTransformer_T_pt_eta_flav_nb
+  UParTAK4:
+    L: bjets_UParTAK4_L_pt_eta_flav_nb
+    M: bjets_UParTAK4_M_pt_eta_flav_nb
+    T: bjets_UParTAK4_T_pt_eta_flav_nb
+
+jet_hist: jets_pt_eta_flav_nb
+
+# Maps histogram axis names -> correctionlib input variable names.
+# Axes not listed here (nbjet_axis) are not inputs to the correction;
+# they become keys of the CorrectionSet instead.
+correctionlib_keys:
+  pt: pt
+  abseta: abseta
+  flav: flav 
+
+# Name of the true-b-jet-count axis in the histograms.
+# Each distinct value becomes a separate Correction key: "{btag_algorithm}_{n}b"
+nbjet_axis: nbjet

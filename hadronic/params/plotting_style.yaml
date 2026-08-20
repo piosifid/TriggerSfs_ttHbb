@@ -1,0 +1,102 @@
+plotting_style:
+  labels_mc:
+    #TTtoLNu2Q: "$t\\bar{t}$ semileptonic"
+    TTto4Q: "$t\\bar{t}$ FH"
+    TTto4Q__ttB: "$t\\bar{t}$+B FH"
+    TTto4Q__ttC: "$t\\bar{t}$+C FH"
+    TTto4Q__ttLF: "$t\\bar{t}$+LF FH"
+    TTBBto4Q_4FS__ttB: "$t\\bar{t}$+B FH (4FS)"
+    TTBBto4Q_4FS__ttC: "$t\\bar{t}$+C FH (4FS)"
+    TTBBto4Q_4FS__ttLF: "$t\\bar{t}$+LF FH (4FS)"
+    TTtoLNu2Q__ttB: "$t\\bar{t}$+B SL"
+    TTtoLNu2Q__ttC: "$t\\bar{t}$+C SL"
+    TTtoLNu2Q__ttLF: "$t\\bar{t}$+LF SL"
+    TTTo2L2Nu : "$t\\bar{t}$ dilepton"
+    TTH_Hto2B: "$t\\bar{t}$H($b\\bar{b}$)"
+    TTHtoNon2B: "$t\\bar{t}$H(other)"
+    singletop: "Single t"
+    TTV: "$t\\bar{t}$V"
+    VJets: "V+jets"
+
+  samples_groups:
+    #"TTV":
+    #  - TTLL_ML_to50
+    #  - TTLL_ML_50
+    #  - TTNuNu
+    #  - TTLNu
+    #  - TTZ
+    #"V+jets":
+    #  - WJetsToLNu
+    #  - DYJetsToLL
+    "$t\\bar{t}$+B":
+      - TTBBto4Q_4FS__ttB
+      - TTBBtoLNu2Q_4FS__ttB
+    "$t\\bar{t}$+C":
+      - TTto4Q__ttC
+      - TTtoLNu2Q__ttC
+    "$t\\bar{t}$+LF":
+      - TTto4Q__ttLF
+      - TTtoLNu2Q__ttLF
+    #"VV":
+    #  - ZZ
+    #  - WW
+    #  - WZ
+
+  colors_mc:
+    #TTto4Q: CMS_dark_orange
+    #TTBBto4Q_4FS__ttB: CMS_dark_orange
+    #TTto4Q__ttB: CMS_dark_orange
+    #TTto4Q__ttC: CMS_orange
+    #TTto4Q__ttLF: CMS_blue
+    "$t\\bar{t}$+B": CMS_dark_orange
+    "$t\\bar{t}$+C": CMS_orange
+    "$t\\bar{t}$+LF": CMS_blue
+    #TTtoLNu2Q: CMS_blue
+    #"$t\\bar{t}$ SL": CMS_brown
+    #TTTo2L2Nu : CMS_brown
+    TTH_Hto2B: CMS_red
+    TTHtoNon2B: CMS_beige
+    singletop: CMS_gray
+    VJets: CMS_brown
+    TTV: CMS_light_blue
+    VV: CMS_beige
+    QCD: CMS_purple
+
+  exclude_samples:
+    - TTto4Q__ttB
+    - TTBBto4Q_4FS__ttC
+    - TTBBto4Q_4FS__ttLF
+    - TTtoLNu2Q__ttB
+    - TTBBtoLNu2Q_4FS__ttC
+    - TTBBtoLNu2Q_4FS__ttLF
+
+
+  #opts_figure:
+  #  datamc:
+  #    figsize: [12,9]
+  #    ylim_log:
+  #      lo: 0.01
+  #      hi: 10000000
+
+#  exclude_samples:
+#    - ttHTobb_ttToSemiLep
+#    - TTToSemiLeptonic__TTToSemiLeptonic_tt+B
+#    - TTbbSemiLeptonic__TTbbSemiLeptonic_tt+LF
+#    - TTbbSemiLeptonic__TTbbSemiLeptonic_tt+C
+
+#  rescale_samples:
+#    TTbbSemiLeptonic__TTbbSemiLeptonic_tt+B: 0.7465542103437566
+
+#  opts_sig:
+#    histtype: "step"
+#    stack: false
+#    flow: "sum"
+#    edges: true
+#    linestyle: solid
+#    linewidth: 1
+#
+#  blind_hists:
+#    categories: [semilep, SR, 4jSR, 5jSR, '>=6jSR']
+#    histograms:
+#      spanet_tthbb_transformed: [0.6, 1.0]
+#      spanet_tthbb: [0.6, 1.0]

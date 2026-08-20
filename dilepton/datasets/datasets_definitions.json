@@ -1,0 +1,694 @@
+{
+    "DATA_MET": {
+        "sample": "DATA_MET",
+        "json_output": "datasets/DATA_MET.json",
+        "files": [
+            {
+                "das_names": [
+                    "/MET/Run2016B-ver1_HIPM_UL2016_MiniAODv2_NanoAODv9-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2016_PreVFP",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "B_ver1"
+                },
+                "das_parents_names": [
+                    "/MET/Run2016B-ver1_HIPM_UL2016_MiniAODv2-v2/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2016B-ver2_HIPM_UL2016_MiniAODv2_NanoAODv9-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2016_PreVFP",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "B_ver2"
+                },
+                "das_parents_names": [
+                    "/MET/Run2016B-ver2_HIPM_UL2016_MiniAODv2-v2/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2016C-HIPM_UL2016_MiniAODv2_NanoAODv9-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2016_PreVFP",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "C"
+                },
+                "das_parents_names": [
+                    "/MET/Run2016C-HIPM_UL2016_MiniAODv2-v2/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2016D-HIPM_UL2016_MiniAODv2_NanoAODv9-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2016_PreVFP",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "D"
+                },
+                "das_parents_names": [
+                    "/MET/Run2016D-HIPM_UL2016_MiniAODv2-v2/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2016E-HIPM_UL2016_MiniAODv2_NanoAODv9-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2016_PreVFP",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "E"
+                },
+                "das_parents_names": [
+                    "/MET/Run2016E-HIPM_UL2016_MiniAODv2-v2/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2016F-UL2016_MiniAODv2_NanoAODv9-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2016_PreVFP",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "F"
+                },
+                "das_parents_names": [
+                    "/MET/Run2016F-UL2016_MiniAODv2-v2/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2016F-HIPM_UL2016_MiniAODv2_NanoAODv9-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2016_PostVFP",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "F"
+                },
+                "das_parents_names": [
+                    "/MET/Run2016F-HIPM_UL2016_MiniAODv2-v2/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2016G-UL2016_MiniAODv2_NanoAODv9-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2016_PostVFP",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "G"
+                },
+                "das_parents_names": [
+                    "/MET/Run2016G-UL2016_MiniAODv2-v2/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2016H-UL2016_MiniAODv2_NanoAODv9-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2016_PostVFP",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "H"
+                },
+                "das_parents_names": [
+                    "/MET/Run2016H-UL2016_MiniAODv2-v2/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/JetMET/Run2022C-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "C"
+                }
+            },
+            {
+                "das_names": [
+                    "/JetMET/Run2022D-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/JetMET/Run2022E-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "E"
+                }
+            },
+            {
+                "das_names": [
+                    "/JetMET/Run2022F-22Sep2023-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "F"
+                }
+            },
+            {
+                "das_names": [
+                    "/JetMET/Run2022G-22Sep2023-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "G"
+                }
+            },
+            {
+                "das_names": [
+                    "/JetMET0/Run2023C-22Sep2023_v1-v1/NANOAOD" , "/JetMET1/Run2023C-22Sep2023_v1-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "Cv1"
+                }
+            },
+            {
+                "das_names": [
+                    "/JetMET0/Run2023C-22Sep2023_v2-v1/NANOAOD" , "/JetMET1/Run2023C-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "Cv2"
+                }
+            },
+            {
+                "das_names": [
+                    "/JetMET0/Run2023C-22Sep2023_v3-v1/NANOAOD" , "/JetMET1/Run2023C-22Sep2023_v3-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "Cv3"
+                }
+            },
+            {
+                "das_names": [
+                    "/JetMET0/Run2023C-22Sep2023_v4-v1/NANOAOD" , "/JetMET1/Run2023C-22Sep2023_v4-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "Cv4"
+                }
+            },
+            {
+                "das_names": [
+                    "/JetMET0/Run2023D-22Sep2023_v1-v1/NANOAOD" , "/JetMET0/Run2023D-22Sep2023_v2-v1/NANOAOD",  "/JetMET1/Run2023D-22Sep2023_v1-v1/NANOAOD" , "/JetMET1/Run2023D-22Sep2023_v12-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_postBPix",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/MET/Run2018A-UL2018_MiniAODv2_NanoAODv9_GT36-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2018",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "A"
+                },
+                "das_parents_names": [
+                    "/MET/Run2018A-UL2018_MiniAODv2_GT36-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2018B-UL2018_MiniAODv2_NanoAODv9_GT36-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2018",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "B"
+                },
+                "das_parents_names": [
+                    "/MET/Run2018B-UL2018_MiniAODv2_GT36-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2018C-UL2018_MiniAODv2_NanoAODv9_GT36-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2018",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "C"
+                },
+                "das_parents_names": [
+                    "/MET/Run2018C-UL2018_MiniAODv2_GT36-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2018D-UL2018_MiniAODv2_NanoAODv9_GT36-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2018",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "D"
+                },
+                "das_parents_names": [
+                    "/MET/Run2018D-UL2018_MiniAODv2_GT36-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017B-02Apr2020-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017_PreL",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "B"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017B-31Mar2018-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017C-02Apr2020-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017_PreL",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "C"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017C-31Mar2018-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017D-02Apr2020-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017_PreL",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "D"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017D-31Mar2018-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017E-02Apr2020-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017_PreL",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "E"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017E-31Mar2018-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017F-02Apr2020-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017_PreL",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "F"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017F-31Mar2018-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017B-UL2017_MiniAODv2_NanoAODv9-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "B"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017B-UL2017_MiniAODv2-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017C-UL2017_MiniAODv2_NanoAODv9-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "C"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017C-UL2017_MiniAODv2-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017D-UL2017_MiniAODv2_NanoAODv9-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "D"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017D-UL2017_MiniAODv2-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017E-UL2017_MiniAODv2_NanoAODv9-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "E"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017E-UL2017_MiniAODv2-v1/MINIAOD"
+                ]
+            },
+            {
+                "das_names": [
+                    "/MET/Run2017F-UL2017_MiniAODv2_NanoAODv9-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2017",
+                    "isMC": false,
+                    "primaryDataset": "MET",
+                    "era": "F"
+                },
+                "das_parents_names": [
+                    "/MET/Run2017F-UL2017_MiniAODv2-v1/MINIAOD"
+                ]
+            }
+        ]
+    },
+    "TTToSemiLeptonic": {
+        "sample": "TTToSemiLeptonic",
+        "json_output": "datasets/backgrounds_MC_ttbar_SL.json",
+        "files": [
+            {
+                "das_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv9-106X_upgrade2018_realistic_v16_L1v1-v1/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2018",
+                    "isMC": true,
+                    "xsec": 365.4574
+                },
+                "das_parents_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": true,
+                    "xsec": 365.4574
+                },
+                "das_parents_names": [
+                    "/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22MiniAODv3-124X_mcRun3_2022_realistic_v12-v5/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv9-106X_mc2017_realistic_v9-v1/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2017",
+                    "isMC": true,
+                    "xsec": 365.4574
+                },
+                "das_parents_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v1/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIIFall17NanoAOD-PU2017_12Apr2018_94X_mc2017_realistic_v14-v2/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2017_PreL",
+                    "isMC": true,
+                    "xsec": 365.4574
+                },
+                "das_parents_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIIFall17MiniAODv2-PU2017_12Apr2018_94X_mc2017_realistic_v14-v2/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": true,
+                    "xsec": 365.4574,
+                    "sum_genweights": 89738756096.0
+                },
+                "das_parents_names": [
+                    "/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EEMiniAODv4-130X_mcRun3_2022_realistic_postEE_v6-v2/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v2/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": true,
+                    "xsec": 365.4574,
+                    "sum_genweights": 89738756096.0
+                },
+                "das_parents_names": [
+                    "/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23MiniAODv4-130X_mcRun3_2023_realistic_v14-v2/MINIAODSIM "
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2023_postBPix",
+                    "isMC": true,
+                    "xsec": 365.4574,
+                    "sum_genweights": 89738756096.0
+                },
+                "das_parents_names": [
+                    "/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixMiniAODv4-130X_mcRun3_2023_realistic_postBPix_v2-v3/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv9-106X_mcRun2_asymptotic_preVFP_v11-v1/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2016_PreVFP",
+                    "isMC": true,
+                    "xsec": 365.4574
+                },
+                "das_parents_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v1/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAOD-106X_mcRun2_asymptotic_v13-v1/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2016_PostVFP",
+                    "isMC": true,
+                    "xsec": 365.4574
+                },
+                "das_parents_names": [
+                    "/TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16MiniAOD-106X_mcRun2_asymptotic_v13-v2/MINIAODSIM"
+                ]
+            }
+        ]
+    },
+    "TTTo2L2Nu": {
+        "sample": "TTTo2L2Nu",
+        "json_output": "datasets/backgrounds_MC_ttbar_DL.json",
+        "files": [
+            {
+                "das_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv9-106X_upgrade2018_realistic_v16_L1v1-v1/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2018",
+                    "isMC": true,
+                    "xsec": 88.3419
+                },
+                "das_parents_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v1/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIIFall17NanoAOD-PU2017_12Apr2018_94X_mc2017_realistic_v14-v1/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2017_PreL",
+                    "isMC": true,
+                    "xsec": 88.3419
+                },
+                "das_parents_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIIFall17MiniAODv2-PU2017_12Apr2018_94X_mc2017_realistic_v14-v1/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv9-106X_mc2017_realistic_v9-v1/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2017",
+                    "isMC": true,
+                    "xsec": 88.3419
+                },
+                "das_parents_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v1/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPV-106X_mcRun2_asymptotic_preVFP_v8-v1/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2016_PreVFP",
+                    "isMC": true,
+                    "xsec": 88.3419
+                },
+                "das_parents_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer19UL16MiniAODAPV-106X_mcRun2_asymptotic_preVFP_v8-v2/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": true,
+                    "xsec": 88.3419,
+                    "sum_genweights": 1911886464.0
+                },
+                "das_parents_names": [
+                    "/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22MiniAODv4-130X_mcRun3_2022_realistic_v5-v2/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": true,
+                    "xsec": 88.3419,
+                    "sum_genweights": 6750439936.0
+                },
+                "das_parents_names": [
+                    "/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EEMiniAODv4-130X_mcRun3_2022_realistic_postEE_v6-v2/MINIAODSIM"
+                ]
+            },
+                        {
+                "das_names": [
+                    "/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2023_postBPix",
+                    "isMC": true,
+                    "xsec": 88.3419,
+                    "sum_genweights": 1911886464.0
+                },
+                "das_parents_names": [
+                    "/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixMiniAODv4-130X_mcRun3_2023_realistic_postBPix_v2-v3/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v2/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": true,
+                    "xsec": 88.3419,
+                    "sum_genweights": 6750439936.0
+                },
+                "das_parents_names": [
+                    "/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23MiniAODv4-130X_mcRun3_2023_realistic_v14-v2/MINIAODSIM"
+                ]
+            },
+            {
+                "das_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv2-106X_mcRun2_asymptotic_v15-v1/NANOAODSIM"
+                ],
+                "metadata": {
+                    "year": "2016_PostVFP",
+                    "isMC": true,
+                    "xsec": 88.3419
+                },
+                "das_parents_names": [
+                    "/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16MiniAOD-106X_mcRun2_asymptotic_v13-v2/MINIAODSIM"
+                ]
+            }
+        ]
+    }
+}
+

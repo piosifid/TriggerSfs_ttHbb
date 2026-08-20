@@ -1,0 +1,5 @@
+chunksize: 70000
+queue: "espresso"
+conda-env: True
+scaleout: 200
+retries: 5

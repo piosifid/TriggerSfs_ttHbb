@@ -1,0 +1,60 @@
+HLT_triggers_prescales:
+    2022_preEE:
+      Electron:
+        Ele8_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele8_CaloIdM_TrackIdM_PFJet30_run355374_362760.json"
+        Ele17_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele17_CaloIdM_TrackIdM_PFJet30_run355374_362760.json"
+        Ele23_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele23_CaloIdM_TrackIdM_PFJet30_run355374_362760.json"
+      Muon:
+        Mu3_PFJet40: "${config_dir:}/prescales/ps_weight_Mu3_PFJet40_run355374_362760.json"
+        Mu8: "${config_dir:}/prescales/ps_weight_Mu8_run355374_362760.json"
+        Mu17: "${config_dir:}/prescales/ps_weight_Mu17_run355374_362760.json" 
+        Mu20: "${config_dir:}/prescales/ps_weight_Mu20_run355374_362760.json"
+        Mu27: "${config_dir:}/prescales/ps_weight_Mu27_run355374_362760.json"
+
+    2022_postEE:
+      Electron:
+        Ele8_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele8_CaloIdM_TrackIdM_PFJet30_run355374_362760.json"
+        Ele17_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele17_CaloIdM_TrackIdM_PFJet30_run355374_362760.json"
+        Ele23_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele23_CaloIdM_TrackIdM_PFJet30_run355374_362760.json"
+      Muon:
+        Mu3_PFJet40: "${config_dir:}/prescales/ps_weight_Mu3_PFJet40_run355374_362760.json"
+        Mu8: "${config_dir:}/prescales/ps_weight_Mu8_run355374_362760.json"
+        Mu17: "${config_dir:}/prescales/ps_weight_Mu17_run355374_362760.json" 
+        Mu20: "${config_dir:}/prescales/ps_weight_Mu20_run355374_362760.json"
+        Mu27: "${config_dir:}/prescales/ps_weight_Mu27_run355374_362760.json"
+
+    2023_preBPix:
+      Electron:
+        Ele8_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele8_CaloIdM_TrackIdM_PFJet30_run366727_370790.json"
+        Ele17_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele17_CaloIdM_TrackIdM_PFJet30_run366727_370790.json"
+        Ele23_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele23_CaloIdM_TrackIdM_PFJet30_run366727_370790.json"
+      Muon:
+        Mu3_PFJet40: "${config_dir:}/prescales/ps_weight_Mu3_PFJet40_run366727_370790.json"
+        Mu8: "${config_dir:}/prescales/ps_weight_Mu8_run366727_370790.json"
+        Mu17: "${config_dir:}/prescales/ps_weight_Mu17_run366727_370790.json" 
+        Mu20: "${config_dir:}/prescales/ps_weight_Mu20_run366727_370790.json"
+        Mu27: "${config_dir:}/prescales/ps_weight_Mu27_run366727_370790.json"
+
+    2023_postBPix:
+      Electron:
+        Ele8_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele8_CaloIdM_TrackIdM_PFJet30_run366727_370790.json"
+        Ele17_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele17_CaloIdM_TrackIdM_PFJet30_run366727_370790.json"
+        Ele23_CaloIdM_TrackIdM_PFJet30: "${config_dir:}/prescales/ps_weight_Ele23_CaloIdM_TrackIdM_PFJet30_run366727_370790.json"
+      Muon:
+        Mu3_PFJet40: "${config_dir:}/prescales/ps_weight_Mu3_PFJet40_run366727_370790.json"
+        Mu8: "${config_dir:}/prescales/ps_weight_Mu8_run366727_370790.json"
+        Mu17: "${config_dir:}/prescales/ps_weight_Mu17_run366727_370790.json" 
+        Mu20: "${config_dir:}/prescales/ps_weight_Mu20_run366727_370790.json"
+        Mu27: "${config_dir:}/prescales/ps_weight_Mu27_run366727_370790.json"
+
+#    "2024":
+#      Electron:
+#        Ele8_CaloIdM_TrackIdM_PFJet30: 1
+#        Ele17_CaloIdM_TrackIdM_PFJet30: 1
+#        Ele23_CaloIdM_TrackIdM_PFJet30: 1
+#      Muon:
+#        Mu3_PFJet40: 1
+#        Mu8: 1
+#        Mu17: 1 
+#        Mu20: 1
+#        Mu27: 1

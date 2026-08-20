@@ -1,0 +1,253 @@
+fontsize: 20
+plotting_style:
+  parameters_eff:
+    "2024":
+      FH_pass:
+        JetGood_Ht:
+          ylim:
+          - 0
+          - 1
+        JetGood_pt_6:
+          ylim:
+          - 0
+          - 1
+      FH_1b_pass:
+        JetGood_Ht:
+          ylim:
+          - 0
+          - 1
+        JetGood_pt_6:
+          ylim:
+          - 0
+          - 1
+      FH_2b_pass:
+        JetGood_Ht:
+          ylim:
+          - 0
+          - 1
+        JetGood_pt_6:
+          ylim:
+          - 0
+          - 1
+      FH_3b_pass:
+        JetGood_Ht:
+          ylim:
+          - 0
+          - 1
+        JetGood_pt_6:
+          ylim:
+          - 0
+          - 1
+      FH_4b_pass:
+        JetGood_Ht:
+          ylim:
+          - 0
+          - 1
+        JetGood_pt_6:
+          ylim:
+          - 0
+          - 1
+      FH_7jet_pass:
+        JetGood_Ht:
+          ylim:
+          - 0
+          - 1
+        JetGood_pt_6:
+          ylim:
+          - 0
+          - 1
+
+  parameters_sf:
+    "2024":
+      FH_pass:
+        JetGood_Ht:
+          ylim:
+          - 0.5
+          - 1.5
+        JetGood_pt_6:
+          ylim:
+          - 0.5
+          - 1.5
+      FH_1b_pass:
+        JetGood_Ht:
+          ylim:
+          - 0.5
+          - 1.5
+        JetGood_pt_6:
+          ylim:
+          - 0.5
+          - 1.5
+      FH_2b_pass:
+        JetGood_Ht:
+          ylim:
+          - 0.5
+          - 1.5
+        JetGood_pt_6:
+          ylim:
+          - 0.5
+          - 1.5
+      FH_3b_pass:
+        JetGood_Ht:
+          ylim:
+          - 0.5
+          - 1.5
+        JetGood_pt_6:
+          ylim:
+          - 0.5
+          - 1.5
+      FH_4b_pass:
+        JetGood_Ht:
+          ylim:
+          - 0.5
+          - 1.5
+        JetGood_pt_6:
+          ylim:
+          - 0.5
+          - 1.5
+      FH_7jet_pass:
+        JetGood_Ht:
+          ylim:
+          - 0.5
+          - 1.5
+        JetGood_pt_6:
+          ylim:
+          - 0.5
+          - 1.5
+
+  parameters_ratio:
+    "2024":
+      FH_pass:
+        j6pt_vs_HT:
+          ylim:
+          - 0.7
+          - 1.3
+      FH_1b_pass:
+        j6pt_vs_HT:
+          ylim:
+          - 0.7
+          - 1.3
+      FH_2b_pass:
+        j6pt_vs_HT:
+          ylim:
+          - 0.7
+          - 1.3
+      FH_3b_pass:
+        j6pt_vs_HT:
+          ylim:
+          - 0.7
+          - 1.3
+      FH_4b_pass:
+        j6pt_vs_HT:
+          ylim:
+          - 0.7
+          - 1.3
+      FH_7jet_pass:
+        j6pt_vs_HT:
+          ylim:
+          - 0.7
+          - 1.3
+
+  parameters_residue:
+    "2024":
+      FH_pass:
+        j6pt_vs_HT:
+          ylim:
+          - -0.3
+          - 0.3
+      FH_1b_pass:
+        j6pt_vs_HT:
+          ylim:
+          - -0.3
+          - 0.3
+      FH_2b_pass:
+        j6pt_vs_HT:
+          ylim:
+          - -0.3
+          - 0.3
+      FH_3b_pass:
+        j6pt_vs_HT:
+          ylim:
+          - -0.3
+          - 0.3
+      FH_4b_pass:
+        j6pt_vs_HT:
+          ylim:
+          - -0.3
+          - 0.3
+      FH_7jet_pass:
+        j6pt_vs_HT:
+          ylim:
+          - -0.3
+          - 0.3
+
+  opts_eff:
+    figure:
+      dpi: 200
+      fontsize_map: 14
+
+  opts_mc:
+    flow: none
+
+  opts_sf:
+    figure:
+      dpi: 200
+      fontsize_map: 14
+
+  opts_map:
+    figure:
+      dpi: 300
+    patch_opts:
+      FH_pass:
+        label: FH inclusive
+      FH_1b_pass:
+        label: FH (n_b = 1)
+      FH_2b_pass:
+        label: FH (n_b = 2)
+      FH_3b_pass:
+        label: FH (n_b = 3)
+      FH_4b_pass:
+        label: "FH (n_b #geq 4)"
+      FH_7jet_pass:
+        label: FH (n_jets #geq 7)
+      data:
+        label: Data
+        vmin: 0.0
+        vmax: 1.0
+      mc:
+        label: MC
+        vmin: 0.0
+        vmax: 1.0
+      sf:
+        label: SF
+        vmin: 0.5
+        vmax: 1.5
+      unc_data:
+        label: Stat. Unc. (Data)
+        vmin: 0.0
+        vmax: 0.5
+      unc_mc:
+        label: Stat. Unc. (MC)
+        vmin: 0.0
+        vmax: 0.5
+      unc_sf:
+        label: Stat. Unc. (SF)
+        vmin: 0.0
+        vmax: 0.5
+      unc_rel_data:
+        label: Rel. Stat. Unc. (Data)
+        vmin: 0.0
+        vmax: 1.0
+      unc_rel_mc:
+        label: Rel. Stat. Unc. (MC)
+        vmin: 0.0
+        vmax: 1.0
+      unc_rel_sf:
+        label: Rel. Stat. Unc. (SF)
+        vmin: 0.0
+        vmax: 1.0
+      ratio_sf:
+        label: Var / Nom (SF)
+        vmin: 0.7
+        vmax: 1.3
+  categorical_axes_data:
+    era: eras

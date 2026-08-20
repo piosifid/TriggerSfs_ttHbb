@@ -1,0 +1,70 @@
+plotting_style:
+  samples_groups:
+    tt+b: 
+      - TTTo2L2Nu__ttb
+    tt+bb: 
+      - TTTo2L2Nu__ttbb
+    tt+2b: 
+      - TTTo2L2Nu__tt2b
+    ttC: 
+      - TTTo2L2Nu__ttC
+    ttLF:
+      - TTTo2L2Nu__ttLF
+    TTToSemiLep:
+      - TTToSemiLeptonic__ttb
+      - TTToSemiLeptonic__ttbb
+      - TTToSemiLeptonic__tt2b
+      - TTToSemiLeptonic__ttC
+      - TTToSemiLeptonic__ttLF
+
+  labels_mc:
+    tt+b : "tt+b (5FS)"
+    tt+bb : "tt+bb (5FS)"
+    tt+2b : "tt+2b (5FS)"
+    ttC: "tt+C (5FS)"
+    ttLF: "tt+LF (5FS)"
+    TTToSemiLep: "SL tt"
+    DYJets: "DY+jets"
+    SingleTop: "single t"
+    ttHTobb: "ttH(bb)"
+    # VV: "VV"
+    # Vjets: "V+jets"
+
+  colors_mc:
+    tt+b: CMS_light_blue
+    tt+2b: CMS_blue
+    tt+bb: CMS_purple
+    ttC: CMS_dark_orange
+    ttLF: CMS_orange
+    DYJets: CMS_beige
+    SingleTop: CMS_dark_orange
+    ttHTobb: CMS_red
+    # VV: CMS_brown
+    # ttV: CMS_gray
+
+
+  exclude_samples:
+    - TTbb_4f_TTTo2L2Nu__ttb
+    - TTbb_4f_TTTo2L2Nu__ttbb
+    - TTbb_4f_TTTo2L2Nu__tt2b
+    - TTbb_4f_TTTo2L2Nu__ttC
+    - TTbb_4f_TTTo2L2Nu__ttLF
+    - TTbb_4f_TTToSemiLeptonic__ttb
+    - TTbb_4f_TTToSemiLeptonic__ttbb
+    - TTbb_4f_TTToSemiLeptonic__tt2b
+    - TTbb_4f_TTToSemiLeptonic__ttC
+    - TTbb_4f_TTToSemiLeptonic__ttLF
+    # - ttH
+
+  opts_mc:
+    histtype: "fill"
+    stack: true
+    flow: "sum"  # add underflow and overflow bin to first/last bin
+
+  opts_ylim:
+    datamc:
+      ylim_log:
+        lo: 0.1
+    systematics:
+      ylim_log:
+        lo: 0.1

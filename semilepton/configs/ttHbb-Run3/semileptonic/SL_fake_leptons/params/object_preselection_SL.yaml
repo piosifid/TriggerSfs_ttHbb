@@ -1,0 +1,40 @@
+object_preselection:
+  Muon:
+    pt: 15.0
+    eta: 2.4
+    # isoFlag: 4 
+    iso: 0.15  #PFIsoTight
+    id: tightId
+
+  Electron:
+    pt: 15.0
+    eta: 2.4 
+    # iso: 6 # so large, it doesnt matter
+    # ~ id: mvaFall17V2Iso_WP80
+    id: mvaTTH #mvaIso_WP80 
+    wp:  
+      tight: 0.3 # 0.9 for v15
+
+
+  Muon_loose:
+    pt: 15.0
+    eta: 2.4
+    iso: 0.15  #PFIsoTight
+    id_loose: mediumId
+    id_tight: tightId
+
+  Electron_loose:
+    pt: 15.0
+    eta: 2.4 
+    id: mvaTTH 
+    wp:  
+      medium: 0.0 # 0.8 for v15
+      tight: 0.3  # 0.9 for v15
+
+  Jet:
+    dr_lepton: 0.4
+    pt: 30.0
+    eta: 2.5
+    jetId: 6 #tight:2; tightlepVeto:6
+    btag: 
+      wp: M

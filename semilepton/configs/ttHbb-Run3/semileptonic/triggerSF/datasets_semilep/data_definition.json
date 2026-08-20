@@ -1,0 +1,377 @@
+{
+    "DATA_EGamma": {
+        "sample": "DATA_EGamma",
+        "json_output": "DATA_EGamma.json",
+        "files": [
+            {
+                "das_names": [
+                    "/EGamma/Run2022C-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "C"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma/Run2022D-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma/Run2022E-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "E"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma/Run2022F-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "F"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma/Run2022G-22Sep2023-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "G"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023C-22Sep2023_v1-v1/NANOAOD", 
+                    "/EGamma1/Run2023C-22Sep2023_v1-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv1"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023C-22Sep2023_v2-v1/NANOAOD", 
+                    "/EGamma1/Run2023C-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv2"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023C-22Sep2023_v3-v1/NANOAOD", 
+                    "/EGamma1/Run2023C-22Sep2023_v3-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv3"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023C-22Sep2023_v4-v1/NANOAOD", 
+                    "/EGamma1/Run2023C-22Sep2023_v4-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv4"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023D-22Sep2023_v1-v1/NANOAOD", 
+                    "/EGamma0/Run2023D-22Sep2023_v2-v1/NANOAOD",
+                    "/EGamma1/Run2023D-22Sep2023_v1-v1/NANOAOD", 
+                    "/EGamma1/Run2023D-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_postBPix",
+                    "isMC": false,
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2024C-MINIv6NANOv15-v1/NANOAOD",
+                    "/EGamma1/Run2024C-MINIv6NANOv15-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "C"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2024D-MINIv6NANOv15-v1/NANOAOD",
+                    "/EGamma1/Run2024D-MINIv6NANOv15-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2024E-MINIv6NANOv15-v1/NANOAOD",
+                    "/EGamma1/Run2024E-MINIv6NANOv15-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "E"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2024F-MINIv6NANOv15-v1/NANOAOD",
+                    "/EGamma1/Run2024F-MINIv6NANOv15-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "F"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2024G-MINIv6NANOv15-v2/NANOAOD",
+                    "/EGamma1/Run2024G-MINIv6NANOv15-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "G"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2024H-MINIv6NANOv15-v2/NANOAOD",
+                    "/EGamma1/Run2024H-MINIv6NANOv15-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "H"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2024I-MINIv6NANOv15_v2-v1/NANOAOD",
+                    "/EGamma1/Run2024I-MINIv6NANOv15_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "I"
+                }
+            }
+	    ]
+    },
+
+    "DATA_SingleMuon": {
+        "sample": "DATA_SingleMuon",
+        "json_output": "DATA_SingleMuon.json",
+        "files": [
+            {
+                "das_names": [
+                    "/Muon/Run2022C-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "C"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon/Run2022D-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon/Run2022E-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "E"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon/Run2022F-22Sep2023-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "F"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon/Run2022G-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "G"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2023C-22Sep2023_v1-v1/NANOAOD", "/Muon1/Run2023C-22Sep2023_v1-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv1"
+                }
+            },
+            {
+                "das_names": [
+                     "/Muon0/Run2023C-22Sep2023_v2-v1/NANOAOD", "/Muon1/Run2023C-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv2"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2023C-22Sep2023_v3-v1/NANOAOD", "/Muon1/Run2023C-22Sep2023_v3-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv3"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2023C-22Sep2023_v4-v1/NANOAOD", "/Muon1/Run2023C-22Sep2023_v4-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv4"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2023D-22Sep2023_v1-v1/NANOAOD", "/Muon0/Run2023D-22Sep2023_v2-v1/NANOAOD",
+                    "/Muon1/Run2023D-22Sep2023_v1-v1/NANOAOD", "/Muon1/Run2023D-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_postBPix",
+                    "isMC": false,
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2024C-MINIv6NANOv15-v1/NANOAOD",
+                    "/Muon1/Run2024C-MINIv6NANOv15-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "C"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2024D-MINIv6NANOv15-v1/NANOAOD",
+                    "/Muon1/Run2024D-MINIv6NANOv15-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2024E-MINIv6NANOv15-v1/NANOAOD",
+                    "/Muon1/Run2024E-MINIv6NANOv15-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "E"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2024F-MINIv6NANOv15-v1/NANOAOD",
+                    "/Muon1/Run2024F-MINIv6NANOv15-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "F"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2024G-MINIv6NANOv15-v1/NANOAOD",
+                    "/Muon1/Run2024G-MINIv6NANOv15-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "G"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2024H-MINIv6NANOv15-v1/NANOAOD",
+                    "/Muon1/Run2024H-MINIv6NANOv15-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "H"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2024I-MINIv6NANOv15_v2-v1/NANOAOD",
+                    "/Muon1/Run2024I-MINIv6NANOv15_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2024",
+                    "isMC": false,
+                    "era": "I"
+                }
+            }
+		]
+    }
+}

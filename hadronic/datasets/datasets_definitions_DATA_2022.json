@@ -1,0 +1,63 @@
+{
+  "DATA_JetMET": {
+    "sample": "DATA_JetMET",
+    "json_output": "datasets/DATA_JetMET.json",
+    "files": [
+      {
+        "das_names": [
+          "/JetMET/Run2022C-22Sep2023-v1/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2022_preEE",
+          "isMC": false,
+          "primaryDataset": "JetMET",
+          "era": "C"
+        }
+      },
+      {
+        "das_names": [
+          "/JetMET/Run2022D-22Sep2023-v1/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2022_preEE",
+          "isMC": false,
+          "primaryDataset": "JetMET",
+          "era": "D"
+        }
+      },
+      {
+        "das_names": [
+          "/JetMET/Run2022E-22Sep2023-v1/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2022_postEE",
+          "isMC": false,
+          "primaryDataset": "JetMET",
+          "era": "E"
+        }
+      },
+      {
+        "das_names": [
+          "/JetMET/Run2022F-22Sep2023-v2/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2022_postEE",
+          "isMC": false,
+          "primaryDataset": "JetMET",
+          "era": "F"
+        }
+      },
+      {
+        "das_names": [
+          "/JetMET/Run2022G-22Sep2023-v2/NANOAOD"
+        ],
+        "metadata": {
+          "year": "2022_postEE",
+          "isMC": false,
+          "primaryDataset": "JetMET",
+          "era": "G"
+        }
+      }
+    ]
+  }
+}

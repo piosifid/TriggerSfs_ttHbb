@@ -1,0 +1,88 @@
+btagging_ParT:
+  working_point:
+    '2022_preEE':
+      btagging_algorithm: btagRobustParTAK4B
+      btagging_WP:
+        L: 0.0849
+        M: 0.4319
+        T: 0.8482
+        XT: 0.9151
+        XXT: 0.9874
+    '2022_postEE':
+      btagging_algorithm: btagRobustParTAK4B
+      btagging_WP:
+        L: 0.0897
+        M: 0.451
+        T: 0.8604
+        XT: 0.9234
+        XXT: 0.9893
+    '2023_preBPix':
+      btagging_algorithm: btagRobustParTAK4B
+      btagging_WP:
+        L: 0.0681
+        M: 0.3487
+        T: 0.7969
+        XT: 0.8882
+        XXT: 0.9883
+    '2023_postBPix':
+      btagging_algorithm: btagRobustParTAK4B
+      btagging_WP:
+        L: 0.0683
+        M: 0.3494
+        T: 0.7994
+        XT: 0.8877
+        XXT: 0.9883
+
+ctagging_CvB_ParT:
+  working_point:
+    '2022_preEE':
+      btagging_algorithm: btagRobustParTAK4CvB
+      btagging_WP:
+        L: 0.068
+        M: 0.130
+        T: 0.095
+    '2022_postEE':
+      btagging_algorithm: btagRobustParTAK4CvB
+      btagging_WP:
+        L: 0.067
+        M: 0.128
+        T: 0.095
+    '2023_preBPix':
+      btagging_algorithm: btagRobustParTAK4CvB
+      btagging_WP:
+        L: 0.087
+        M: 0.153
+        T: 0.113
+    '2023_postBPix':
+      btagging_algorithm: btagRobustParTAK4CvB
+      btagging_WP:
+        L: 0.091
+        M: 0.157
+        T: 0.116
+
+ctagging_CvL_ParT:
+  working_point:
+    '2022_preEE':
+      btagging_algorithm: btagRobustParTAK4CvL
+      btagging_WP:
+        L: 0.039
+        M: 0.117
+        T: 0.360
+    '2022_postEE':
+      btagging_algorithm: btagRobustParTAK4CvL
+      btagging_WP:
+        L: 0.039
+        M: 0.117
+        T: 0.358
+    '2023_preBPix':
+      btagging_algorithm: btagRobustParTAK4CvL
+      btagging_WP:
+        L: 0.038
+        M: 0.109
+        T: 0.308
+    '2023_postBPix':
+      btagging_algorithm: btagRobustParTAK4CvL
+      btagging_WP:
+        L: 0.038
+        M: 0.110
+        T: 0.308

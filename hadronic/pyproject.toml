@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64", "setuptools_scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tthbb-fully-hadronic"
+version = "0.1.0"
+description = "PocketCoffea configuration files for the ttH(bb) fully hadronic analysis with Run 3 datasets"
+readme = "README.md"
+authors = [
+    {name = "Matteo Marchegiani", email = "matteo.marchegiani@cern.ch"},
+    {name = "Sena Durgut", email = "sena.durgut@cern.ch"},
+]
+maintainers = [
+    {name = "Matteo Marchegiani", email = "matteo.marchegiani@cern.ch"},
+    {name = "Sena Durgut", email = "sena.durgut@cern.ch"},
+]
+license = {file = "LICENSE"}
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: BSD License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "pocket-coffea>=0.9.10",
+]
+
+[project.optional-dependencies]
+dev = ["snakeviz", "memray", "flake8", "black", "pytest>=6", "pytest-cov>=3", "pre-commit", "nox"]
+test = ["pytest>=6", "pytest-cov>=3"]
+dask = ["dask>=2024.8.1", "distributed", "dask_lxplus", "bokeh>=3.1.0"]
+
+[project.urls]
+Homepage = "https://github.com/mmarchegiani/ttHbb-fully-hadronic"
+Repository = "https://github.com/mmarchegiani/ttHbb-fully-hadronic"
+
+[tool.setuptools]
+packages = ["tthbb_fh"]
+
+[tool.setuptools.package-data]
+"*" = ["*.yaml", "*.yml", "*.json"]

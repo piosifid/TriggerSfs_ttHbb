@@ -1,0 +1,6 @@
+chunksize: 50000
+queue: "espresso"
+local-virtualenv: true
+mem-per-worker: "4GB"
+scaleout: 20
+retries: 1

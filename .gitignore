@@ -1,0 +1,12 @@
+# Byte-compiled files
+__pycache__/
+*.pyc
+
+# CERN EOS/AFS versioning artifacts
+.sys.v#.*
+
+# Generated plots and analysis outputs
+plots_sf/
+plots_sf_statistic/
+test/
+DE_20Aug/

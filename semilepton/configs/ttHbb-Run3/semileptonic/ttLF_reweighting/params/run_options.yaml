@@ -1,0 +1,21 @@
+scaleout: 100
+chunksize: 100000
+walltime: "1:00:00"
+mem-per-worker: "4GB" # GB
+queue: "short"
+tree-reduction: 5
+
+#group-samples:
+#  signal:
+#    - "TTH_Hto2B"
+#    - "TTHtoNon2B"
+#  TTbbDileptonic:
+#    - "TTTo2L2Nu"
+#  TTbbSemiLeptonic:
+#    - "TTToLNu2Q"
+#  MinorBkg:
+#    - "SingleTop"
+#    - "WJetsToLNu"
+#  DATA:
+#    - "DATA_EGamma"
+#    - "DATA_SingleMuon"

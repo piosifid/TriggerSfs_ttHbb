@@ -1,0 +1,73 @@
+HLT_triggers:
+
+  "2022_preEE":
+    SingleEle: 
+    #- Ele30_WPTight_Gsf
+      - Ele8_CaloIdM_TrackIdM_PFJet30
+      - Ele17_CaloIdM_TrackIdM_PFJet30
+      - Ele23_CaloIdM_TrackIdM_PFJet30
+    SingleMuon: 
+      #- IsoMu24
+      - Mu3_PFJet40
+      - Mu8
+      - Mu17 
+      - Mu20
+      - Mu27
+
+  "2022_postEE":
+    SingleEle: 
+    #- Ele30_WPTight_Gsf
+      - Ele8_CaloIdM_TrackIdM_PFJet30
+      - Ele17_CaloIdM_TrackIdM_PFJet30
+      - Ele23_CaloIdM_TrackIdM_PFJet30
+    SingleMuon: 
+      #- IsoMu24
+      - Mu3_PFJet40
+      - Mu8
+      - Mu17 
+      - Mu20
+      - Mu27
+
+  "2023_preBPix":
+    SingleEle: 
+    #- Ele30_WPTight_Gsf
+      - Ele8_CaloIdM_TrackIdM_PFJet30
+      - Ele17_CaloIdM_TrackIdM_PFJet30
+      - Ele23_CaloIdM_TrackIdM_PFJet30
+    SingleMuon: 
+      #- IsoMu24
+      - Mu3_PFJet40
+      - Mu8
+      - Mu17 
+      - Mu20
+      - Mu27
+
+  "2023_postBPix":
+    SingleEle: 
+    #- Ele30_WPTight_Gsf
+      - Ele8_CaloIdM_TrackIdM_PFJet30
+      - Ele17_CaloIdM_TrackIdM_PFJet30
+      - Ele23_CaloIdM_TrackIdM_PFJet30
+    SingleMuon: 
+      #- IsoMu24
+      - Mu3_PFJet40
+      - Mu8
+      - Mu17 
+      - Mu20
+      - Mu27
+
+  "2024":
+    SingleEle: 
+      SingleEle: 
+    #- Ele30_WPTight_Gsf
+      - Ele8_CaloIdM_TrackIdM_PFJet30
+      - Ele17_CaloIdM_TrackIdM_PFJet30
+      - Ele23_CaloIdM_TrackIdM_PFJet30
+    SingleMuon: 
+      #- IsoMu24
+      - Mu3_PFJet40
+      - Mu8
+      - Mu17 
+      - Mu20
+      - Mu27
+

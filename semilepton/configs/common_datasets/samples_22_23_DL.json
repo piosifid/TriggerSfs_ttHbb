@@ -1,0 +1,1000 @@
+{    
+    "DATA_EGamma": {
+        "sample": "DATA_EGamma",
+        "json_output": "files_22_23_DL.json",
+        "files": [
+            {
+                "das_names": [
+                    "/EGamma/Run2022C-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "C"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma/Run2022D-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma/Run2022E-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "E"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma/Run2022F-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "F"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma/Run2022G-22Sep2023-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "G"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023C-22Sep2023_v1-v1/NANOAOD", 
+                    "/EGamma1/Run2023C-22Sep2023_v1-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv1"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023C-22Sep2023_v2-v1/NANOAOD", 
+                    "/EGamma1/Run2023C-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv2"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023C-22Sep2023_v3-v1/NANOAOD", 
+                    "/EGamma1/Run2023C-22Sep2023_v3-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv3"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023C-22Sep2023_v4-v1/NANOAOD", 
+                    "/EGamma1/Run2023C-22Sep2023_v4-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv4"
+                }
+            },
+            {
+                "das_names": [
+                    "/EGamma0/Run2023D-22Sep2023_v1-v1/NANOAOD", 
+                    "/EGamma0/Run2023D-22Sep2023_v2-v1/NANOAOD",
+                    "/EGamma1/Run2023D-22Sep2023_v1-v1/NANOAOD", 
+                    "/EGamma1/Run2023D-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_postBPix",
+                    "isMC": false,
+                    "era": "D"
+                }
+            }
+	    ]
+    },
+    "DATA_DoubleMuon": {
+        "sample": "DATA_DoubleMuon",
+        "json_output": "files_22_23_DL.json",
+        "files": [
+            {
+                "das_names": [
+                    "/Muon/Run2022C-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "C"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon/Run2022D-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon/Run2022E-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "E"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon/Run2022F-22Sep2023-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "F"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon/Run2022G-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "G"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2023C-22Sep2023_v1-v1/NANOAOD", "/Muon1/Run2023C-22Sep2023_v1-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv1"
+                }
+            },
+            {
+                "das_names": [
+                     "/Muon0/Run2023C-22Sep2023_v2-v1/NANOAOD", "/Muon1/Run2023C-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv2"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2023C-22Sep2023_v3-v1/NANOAOD", "/Muon1/Run2023C-22Sep2023_v3-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv3"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2023C-22Sep2023_v4-v1/NANOAOD", "/Muon1/Run2023C-22Sep2023_v4-v2/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_preBPix",
+                    "isMC": false,
+                    "era": "Cv4"
+                }
+            },
+            {
+                "das_names": [
+                    "/Muon0/Run2023D-22Sep2023_v1-v1/NANOAOD", "/Muon0/Run2023D-22Sep2023_v2-v1/NANOAOD",
+                    "/Muon1/Run2023D-22Sep2023_v1-v1/NANOAOD", "/Muon1/Run2023D-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_postBPix",
+                    "isMC": false,
+                    "era": "D"
+                }
+            }
+		]
+    },
+    "DATA_MuonEG": {
+        "sample": "DATA_MuonEG",
+        "json_output": "files_22_23_DL.json",
+        "files": [
+            {
+                "das_names": [
+                    "/MuonEG/Run2022C-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "C"
+                }
+            },
+            {
+                "das_names": [
+                    "/MuonEG/Run2022D-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_preEE",
+                    "isMC": false,
+                    "era": "D"
+                }
+            },
+            {
+                "das_names": [
+                    "/MuonEG/Run2022E-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "E"
+                }
+            },
+            {
+                "das_names": [
+                    "/MuonEG/Run2022F-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "F"
+                }
+            },
+            {
+                "das_names": [
+                    "/MuonEG/Run2022G-22Sep2023-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2022_postEE",
+                    "isMC": false,
+                    "era": "G"
+                }
+            },
+			{
+				"das_names": [
+					"/MuonEG/Run2023C-22Sep2023_v1-v1/NANOAOD"
+				],
+				"metadata": {
+					"year": "2023_preBPix",
+					"isMC": false,
+					"era": "Cv1"
+				}
+			},
+			{
+				"das_names": [
+					"/MuonEG/Run2023C-22Sep2023_v2-v1/NANOAOD"
+				],
+				"metadata": {
+					"year": "2023_preBPix",
+					"isMC": false,
+					"era": "Cv2"
+				}
+			},
+			{
+				"das_names": [
+					"/MuonEG/Run2023C-22Sep2023_v3-v1/NANOAOD"
+				],
+				"metadata": {
+					"year": "2023_preBPix",
+					"isMC": false,
+					"era": "Cv3"
+				}
+			},
+			{
+				"das_names": [
+					"/MuonEG/Run2023C-22Sep2023_v4-v1/NANOAOD"
+				],
+				"metadata": {
+					"year": "2023_preBPix",
+					"isMC": false,
+					"era": "Cv4"
+				}
+			},
+			{
+                "das_names": [
+                    "/MuonEG/Run2023D-22Sep2023_v1-v1/NANOAOD", 
+                    "/MuonEG/Run2023D-22Sep2023_v2-v1/NANOAOD"
+                ],
+                "metadata": {
+                    "year": "2023_postBPix",
+                    "isMC": false,
+                    "era": "D"
+                }
+            }    
+		]
+    },
+    "TTH_Hto2B":{
+        "sample": "TTH_Hto2B",
+        "json_output"    : "files_22_23_DL.json",
+        "files":[
+            { 
+                "das_names": ["/TTHto2B_M-125_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 0.331968
+                }
+            },
+            { 
+                "das_names": ["/TTHto2B_M-125_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 0.331968
+                }
+            },
+            { 
+                "das_names": ["/TTHto2B_M-125_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+		            "xsec": 0.331968
+                }
+            },
+            { 
+                "das_names": ["/TTHto2B_M-125_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+		            "xsec": 0.331968
+                }
+            }
+        ]
+    },
+    "TTH_Hto2B_v2":{
+        "sample": "TTH_Hto2B_v2",
+        "json_output"    : "files_22_23_DL.json",
+        "files":[
+            { 
+                "das_names": ["/TTH_Hto2B_M-125_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 0.331968
+                }
+            },
+            { 
+                "das_names": ["/TTH_Hto2B_M-125_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 0.331968
+                }
+            }
+        ]
+    },
+    "TTTo2L2Nu": {
+        "sample": "TTTo2L2Nu",
+        "json_output"    : "Run3_MC_ttBkg.json",
+        "files": [
+            { 
+				"das_names": ["/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+                    "xsec": 98.0963
+                }
+            },
+            { 
+				"das_names": ["/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+                    "xsec": 98.0963
+                }
+            },
+            { 
+				"das_names": ["/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+                    "xsec": 98.0963
+                }
+            },
+            { 
+				"das_names": ["/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+                    "xsec": 98.0963
+                }
+            }
+        ]
+    },
+    "TTToLNu2Q": {
+        "sample": "TTToLNu2Q",
+        "json_output"    : "files_22_23_DL.json",
+        "files": [
+            { 
+				"das_names": ["/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+                    "xsec": 405.8099
+                }
+            },
+            { "das_names": ["/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+                    "xsec": 405.8099
+                }
+            },
+            { 
+				"das_names": ["/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+                    "xsec": 405.8099
+                }
+            },
+            { 
+				"das_names": ["/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+                    "xsec": 405.8099
+                }
+            }
+        ]
+    },
+    "TTBBto2L2Nu": {
+        "sample": "TTBBto2L2Nu",
+        "json_output"    : "files_22_23_DL.json",
+        "files": [
+            { 
+				"das_names": ["/TTBBto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+                    "xsec": 3.91545
+                }
+            },
+            { "das_names": ["/TTBBto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+                    "xsec": 3.91545
+                }
+            },
+            { 
+				"das_names": ["/TTBBto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v15-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+                    "xsec": 3.91545
+                }
+            },
+            { 
+				"das_names": ["/TTBBto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+                    "xsec": 3.91545
+                }
+            }
+        ]
+    },
+    "TTBBtoLNu2Q": {
+        "sample": "TTBBto2L2Nu",
+        "json_output"    : "files_22_23_DL.json",
+        "files": [
+            { 
+				"das_names": ["/TTBBtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+                    "xsec": 17.3889
+                }
+            },
+            { "das_names": [" /TTBBtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+                    "xsec": 17.3889
+                }
+            },
+            { 
+				"das_names": ["/TTBBtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v15-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+                    "xsec": 17.3889
+                }
+            },
+            { 
+				"das_names": ["/TTBBtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+                    "xsec": 17.3889
+                }
+            }
+        ]
+    },
+    "TWminusto2L2Nu":{
+        "sample": "TWto2L2Nu",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 4.6511
+                }
+            },
+            { 
+                "das_names": ["/TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 4.6511
+                }
+            },
+            { 
+                "das_names": ["/TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+		            "xsec": 4.6511
+                }
+            },
+            { 
+                "das_names": ["/TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+		            "xsec": 4.6511
+                }
+            }
+        ]
+    },
+    "TbarWplusto2L2Nu":{
+        "sample": "TWto2L2Nu",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 4.6511
+                }
+            },
+            { 
+                "das_names": ["/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 4.6511
+                }
+            },
+            { 
+                "das_names": ["/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v15-v4/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+		            "xsec": 4.6511
+                }
+            },
+            { 
+                "das_names": ["/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+		            "xsec": 4.6511
+                }
+            }
+        ]
+    },
+    "TTLL_MLL-4to50":{
+        "sample": "TTLL",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/TTLL_MLL-4to50_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+                    "xsec": 0.03949
+                }
+            },
+            { 
+                "das_names": ["/TTLL_MLL-4to50_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+                    "xsec": 0.03949
+                }
+            },
+            { 
+                "das_names": ["/TTLL_MLL-4to50_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v15-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+                    "xsec": 0.03949
+                }
+            },
+            { 
+                "das_names": ["/TTLL_MLL-4to50_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+                    "xsec": 0.03949
+                }
+            }
+        ]
+    },
+    "TTLL_MLL-50":{
+        "sample": "TTLL",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/TTLL_MLL-50_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+                    "xsec": 0.08646
+                }
+            },
+            { 
+                "das_names": ["/TTLL_MLL-50_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+                    "xsec": 0.08646
+                }
+            },
+            { 
+                "das_names": ["/TTLL_MLL-50_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v15-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+                    "xsec": 0.08646
+                }
+            },
+            { 
+                "das_names": ["/TTLL_MLL-50_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+                    "xsec": 0.08646
+                }
+            }
+        ]
+    },
+    "TTNuNu":{
+        "sample": "TTNuNu",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/TTNuNu_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+                    "xsec": 0.1638
+                }
+            },
+            { 
+                "das_names": ["/TTNuNu_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+                    "xsec": 0.1638
+                }
+            },
+            { 
+                "das_names": ["/TTNuNu_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v15-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+                    "xsec": 0.1638
+                }
+            },
+            { 
+                "das_names": ["/TTNuNu_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+                    "xsec": 0.1638
+                }
+            }
+        ]
+    },
+    "TTLNu":{
+        "sample": "TTLNu",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/TTLNu-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v1/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+                    "xsec": 0.25
+                }
+            },
+            { 
+                "das_names": ["/TTLNu-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v4/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+                    "xsec": 0.25
+                }
+            }
+        ]
+    },
+    "TTZ-ZtoQQ":{
+        "sample": "TTZ-ZtoQQ",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/TTZ-ZtoQQ-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+                    "xsec": 0.6209
+                }
+            },
+            { 
+                "das_names": ["/TTZ-ZtoQQ-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+                    "xsec": 0.6209
+                }
+            }
+        ]
+    },
+    "DYto2L-2Jets_MLL-10to50":{
+        "sample": "DYJetsToLL",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 19982.5
+                }
+            },
+            { 
+                "das_names": ["/DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 19982.5
+                }
+            },
+            { 
+                "das_names": ["/DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14_ext1-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+		            "xsec": 19982.5
+                }
+            },
+            { 
+                "das_names": ["/DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2_ext1-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+		            "xsec": 19982.5
+                }
+            }
+        ]
+    },
+    "DYto2L-2Jets_MLL-50":{
+        "sample": "DYJetsToLL",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/DYto2L-2Jets_MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 6345.99
+                }
+            },
+            { 
+                "das_names": ["/DYto2L-2Jets_MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 6345.99
+                }
+            },
+            { 
+                "das_names": ["/DYto2L-2Jets_MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v1/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+		            "xsec": 6345.99
+                }
+            },
+            { 
+                "das_names": ["/DYto2L-2Jets_MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+		            "xsec": 6345.99
+                }
+            }
+        ]
+    },
+    "WtoLNu-2Jets":{
+        "sample": "WtoLNu+jets",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/WtoLNu-2Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 64481.58
+                }
+            },
+            { 
+                "das_names": ["/WtoLNu-2Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 64481.58
+                }
+            },
+            { 
+                "das_names": ["/WtoLNu-2Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v15-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+		            "xsec": 64481.58
+                }
+            },
+            { 
+                "das_names": ["/WtoLNu-2Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+		            "xsec": 64481.58
+                }
+            }
+        ]
+    },
+    "WWto2L2Nu":{
+        "sample": "WWto2L2Nu",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/WWto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 12.98
+                }
+            },
+            { 
+                "das_names": ["/WWto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 12.98
+                }
+            },
+            { 
+                "das_names": ["/WWto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v4/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+		            "xsec": 12.98
+                }
+            },
+            { 
+                "das_names": ["/WWto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+		            "xsec": 12.98
+                }
+            }
+        ]
+    },
+    "WZto3LNu":{
+        "sample": "WZto3LNu",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/WZto3LNu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 8.17
+                }
+            },
+            { 
+                "das_names": ["/WZto3LNu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 8.17
+                }
+            },
+            { 
+                "das_names": ["/WZto3LNu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_preBPix",
+                    "isMC": true,
+		            "xsec": 8.17
+                }
+            },
+            { 
+                "das_names": ["/WZto3LNu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2023_postBPix",
+                    "isMC": true,
+		            "xsec": 8.17
+                }
+            }
+        ]
+    },
+    "ZZto2L2Nu":{
+        "sample": "ZZto2L2Nu",
+        "json_output"    : "Run3_MC_otherBKG.json",
+        "files":[
+            { 
+                "das_names": ["/ZZto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22NanoAODv12-130X_mcRun3_2022_realistic_v5-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_preEE",
+                    "isMC": true,
+		            "xsec": 8.17
+                }
+            },
+            { 
+                "das_names": ["/ZZto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer22EENanoAODv12-130X_mcRun3_2022_realistic_postEE_v6-v2/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 8.17
+                }
+            },
+            { 
+                "das_names": ["/ZZto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 8.17
+                }
+            },
+            { 
+                "das_names": ["/ZZto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v3/NANOAODSIM"],
+                "metadata": {
+                    "year":"2022_postEE",
+                    "isMC": true,
+		            "xsec": 8.17
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,105 @@
+HLT_triggers:
+  2022_preEE:
+    JetMET:
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepCSV_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepCSV_2p94
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepCSV_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepCSV_4p5
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    - PFHT450_SixPFJet36_PFBTagDeepCSV_1p59
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    - PFHT1050
+  2022_postEE:
+    JetMET:
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepCSV_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepCSV_2p94
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepCSV_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepCSV_4p5
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    - PFHT450_SixPFJet36_PFBTagDeepCSV_1p59
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    - PFHT1050
+  2023_preBPix:
+    JetMET0:
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    - PFHT340_QuadPFJet70_50_40_40_PNet2BTagMean0p70
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    - PFHT1050
+    JetMET1:
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    - PFHT340_QuadPFJet70_50_40_40_PNet2BTagMean0p70
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    - PFHT1050
+    ParkingHH:
+    - PFHT280_QuadPFJet30_PNet2BTagMean0p55
+    - PFHT280_QuadPFJet30_PNet2BTagMean0p60
+    - PFHT280_QuadPFJet35_PNet2BTagMean0p60
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    - PFHT340_QuadPFJet70_50_40_40_PNet2BTagMean0p70
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    - PFHT450_SixPFJet36_PNetBTag0p35
+  2023_postBPix:
+    JetMET0:
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    - PFHT340_QuadPFJet70_50_40_40_PNet2BTagMean0p70
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    - PFHT1050
+    JetMET1:
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    - PFHT340_QuadPFJet70_50_40_40_PNet2BTagMean0p70
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    - PFHT1050
+    ParkingHH:
+    - PFHT280_QuadPFJet30_PNet2BTagMean0p55
+    - PFHT280_QuadPFJet30_PNet2BTagMean0p60
+    - PFHT280_QuadPFJet35_PNet2BTagMean0p60
+    - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+    - PFHT340_QuadPFJet70_50_40_40_PNet2BTagMean0p70
+    - PFHT400_FivePFJet_100_100_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_FivePFJet_120_120_60_30_30_DoublePFBTagDeepJet_4p5
+    - PFHT400_SixPFJet32_DoublePFBTagDeepJet_2p94
+    - PFHT450_SixPFJet36_PFBTagDeepJet_1p59
+    - PFHT450_SixPFJet36_PNetBTag0p35
+  "2024":
+    JetMET0:
+    - PFHT1050
+    JetMET1:
+    - PFHT1050
+    ParkingHH:
+    - PFHT250_QuadPFJet25_PNet2BTagMean0p55
+    - PFHT250_QuadPFJet30_PNet2BTagMean0p55
+    - PFHT280_QuadPFJet30_PNet2BTagMean0p55
+    - PFHT280_QuadPFJet30_PNet2BTagMean0p60
+    - PFHT280_QuadPFJet35_PNet2BTagMean0p60
+#    - PFHT330PT30_QuadPFJet_75_60_45_40 # prescaled
+    - PFHT330PT30_QuadPFJet_75_60_45_40_PNet3BTag_2p0
+    - PFHT330PT30_QuadPFJet_75_60_45_40_PNet3BTag_4p3
+    - PFHT340_QuadPFJet70_50_40_40_PNet2BTagMean0p70
+    - PFHT400_FivePFJet_120_120_60_30_30_PNet2BTag_4p3
+    - PFHT400_FivePFJet_120_120_60_30_30_PNet2BTag_5p6
+#    - PFHT400_SixPFJet32 # prescaled
+    - PFHT400_SixPFJet32_PNet2BTagMean0p50
+#    - PFHT450_SixPFJet36 # prescaled
+    - PFHT450_SixPFJet36_PNetBTag0p35
+

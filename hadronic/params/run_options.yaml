@@ -1,0 +1,7 @@
+scaleout: 300
+chunksize: 400000
+walltime: "8:00:00"
+mem-per-worker: "8GB" # GB
+queue: "workday"
+tree-reduction: 5
+dask-scheduler-port: 8786

@@ -1,0 +1,13 @@
+plotting_style:
+
+  only_samples:
+    - MC_ttHToBB_M-50_2018
+    - MC_ttHToBB_M-125_2018
+    - MC_ttHToBB_M-400_2018
+    # - ttH
+  variations: False
+
+  opts_mc:
+    histtype: "fill"
+    stack: true
+    flow: "sum"  # add underflow and overflow bin to first/last bin

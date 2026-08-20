@@ -1,0 +1,199 @@
+plotting_style:
+  fontsize: 20
+  correlation:
+    "2022_preEE":
+      SingleEle_pass: 1.0   # update after correlation run
+      SingleMu_pass:  1.0   # update after correlation run
+    "2022_postEE":
+      SingleEle_pass: 1.0
+      SingleMu_pass:  1.0
+    "2023_preBPix":
+      SingleEle_pass: 1.0
+      SingleMu_pass:  1.0
+    "2023_postBPix":
+      SingleEle_pass: 1.0
+      SingleMu_pass:  1.0
+    "2024":
+      SingleEle_pass: 1.0
+      SingleMu_pass:  1.0
+
+  parameters_eff:
+    "2024":
+      SingleEle_pass:
+        electron_pt_eta:
+          ylim:
+          - 0
+          - 1
+        electron_pt_etaSC:
+          ylim:
+          - 0
+          - 1
+        muon_pt_abseta:
+          ylim:
+          - 0
+          - 1
+      SingleMu_pass:
+        electron_pt_eta:
+          ylim:
+          - 0
+          - 1
+        electron_pt_etaSC:
+          ylim:
+          - 0
+          - 1
+        muon_pt_abseta:
+          ylim:
+          - 0
+          - 1
+
+  parameters_sf:
+    "2024":
+      SingleEle_pass:
+        electron_pt_eta:
+          ylim:
+          - 0.5
+          - 1.5
+        electron_pt_etaSC:
+          ylim:
+          - 0.5
+          - 1.5
+        muon_pt_abseta:
+          ylim:
+          - 0.5
+          - 1.5
+      SingleMu_pass:
+        electron_pt_eta:
+          ylim:
+          - 0.5
+          - 1.5
+        electron_pt_etaSC:
+          ylim:
+          - 0.5
+          - 1.5
+        muon_pt_abseta:
+          ylim:
+          - 0.5
+          - 1.5
+
+  parameters_ratio:
+    "2024":
+      SingleEle_pass:
+        electron_pt_eta:
+          ylim:
+          - 0.7
+          - 1.3
+        electron_pt_etaSC:
+          ylim:
+          - 0.7
+          - 1.3
+        muon_pt_abseta:
+          ylim:
+          - 0.7
+          - 1.3
+      SingleMu_pass:
+        electron_pt_eta:
+          ylim:
+          - 0.7
+          - 1.3
+        electron_pt_etaSC:
+          ylim:
+          - 0.7
+          - 1.3
+        muon_pt_abseta:
+          ylim:
+          - 0.7
+          - 1.3
+
+  parameters_residue:
+    "2024":
+      SingleEle_pass:
+        electron_pt_eta:
+          ylim:
+          - -0.3
+          - 0.3
+        electron_pt_etaSC:
+          ylim:
+          - -0.3
+          - 0.3
+        muon_pt_abseta:
+          ylim:
+          - -0.3
+          - 0.3
+      SingleMu_pass:
+        electron_pt_eta:
+          ylim:
+          - -0.3
+          - 0.3
+        electron_pt_etaSC:
+          ylim:
+          - -0.3
+          - 0.3
+        muon_pt_abseta:
+          ylim:
+          - -0.3
+          - 0.3
+
+  opts_eff:
+    figure:
+      dpi: 200
+      fontsize_map: 14
+
+  opts_mc:
+    flow: none
+
+  opts_sf:
+    figure:
+      dpi: 200
+      fontsize_map: 14
+
+  opts_map:
+    figure:
+      dpi: 300
+    patch_opts:
+      SingleEle_pass:
+        label: Single Electron
+      SingleMu_pass:
+        label: Single Muon
+      data:
+        label: Data
+        vmin: 0.0
+        vmax: 1.0
+      mc:
+        label: MC
+        vmin: 0.0
+        vmax: 1.0
+      sf:
+        label: SF
+        vmin: 0.5
+        vmax: 1.5
+      unc_data:
+        label: Stat. Unc. (Data)
+        vmin: 0.0
+        vmax: 0.5
+      unc_mc:
+        label: Stat. Unc. (MC)
+        vmin: 0.0
+        vmax: 0.5
+      unc_sf:
+        label: Stat. Unc. (SF)
+        vmin: 0.0
+        vmax: 0.5
+      unc_rel_data:
+        label: Rel. Stat. Unc. (Data)
+        vmin: 0.0
+        vmax: 1.0
+      unc_rel_mc:
+        label: Rel. Stat. Unc. (MC)
+        vmin: 0.0
+        vmax: 1.0
+      unc_rel_sf:
+        label: Rel. Stat. Unc. (SF)
+        vmin: 0.0
+        vmax: 1.0
+      ratio_sf:
+        label: Var / Nom (SF)
+        vmin: 0.7
+        vmax: 1.3
+
+  categorical_axes_data:
+    era: eras

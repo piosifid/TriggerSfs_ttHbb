@@ -1,0 +1,2 @@
+pocket-coffea run --cfg config_spanet_inference_2022.py --executor-custom-setup tthbb_fh/executors/onnx_executor.py --process-separately -o /eos/user/m/mmarcheg/ttHbb/run3/fullyhadronic/spanet/multiple_wp_LMT_2022 -ro params/run_options_inference.yaml
+pocket-coffea run --cfg config_spanet_inference_2023.py --executor-custom-setup tthbb_fh/executors/onnx_executor.py --process-separately -o /eos/user/m/mmarcheg/ttHbb/run3/fullyhadronic/spanet/multiple_wp_LMT_2023 -ro params/run_options_inference.yaml

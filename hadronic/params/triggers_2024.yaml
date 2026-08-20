@@ -1,0 +1,23 @@
+HLT_triggers:
+  "2024":
+    JetMET0:
+    - PFHT1050
+    JetMET1:
+    - PFHT1050
+    ParkingHH:
+    - PFHT250_QuadPFJet25_PNet2BTagMean0p55
+    - PFHT250_QuadPFJet30_PNet2BTagMean0p55
+    - PFHT280_QuadPFJet30_PNet2BTagMean0p55
+    - PFHT280_QuadPFJet30_PNet2BTagMean0p60
+    - PFHT280_QuadPFJet35_PNet2BTagMean0p60
+#    - PFHT330PT30_QuadPFJet_75_60_45_40 # prescaled
+    - PFHT330PT30_QuadPFJet_75_60_45_40_PNet3BTag_2p0
+    - PFHT330PT30_QuadPFJet_75_60_45_40_PNet3BTag_4p3
+    - PFHT340_QuadPFJet70_50_40_40_PNet2BTagMean0p70
+    - PFHT400_FivePFJet_120_120_60_30_30_PNet2BTag_4p3
+    - PFHT400_FivePFJet_120_120_60_30_30_PNet2BTag_5p6
+#    - PFHT400_SixPFJet32 # prescaled
+    - PFHT400_SixPFJet32_PNet2BTagMean0p50
+#    - PFHT450_SixPFJet36 # prescaled
+    - PFHT450_SixPFJet36_PNetBTag0p35
+

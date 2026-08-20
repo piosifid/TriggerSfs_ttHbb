@@ -1,0 +1,13 @@
+HLT_triggers:
+   "2024":
+     6jet_1b_pnet:
+       - PFHT450_SixPFJet36_PNetBTag0p35
+
+     6jet_2b_pnet:
+       - PFHT400_SixPFJet32_PNet2BTagMean0p50
+
+     4jet_3b_dcsv:
+       - PFHT330PT30_QuadPFJet_75_60_45_40_TriplePFBTagDeepJet_4p5
+
+     4jet_2b_pnet:
+       - PFHT250_QuadPFJet25_PNet2BTagMean0p55

@@ -1,0 +1,23 @@
+
+jets_calibration:
+  apply_jec_nominal:  # this is needed to know which collection is corrected with which jet factory
+    2016_PreVFP: True
+    2016_PostVFP: True
+    "2017": True
+    "2018": True
+    2022_preEE: True
+    2022_postEE: True
+    2023_preBPix: True
+    2023_postBPix: True
+    "2024": True
+
+  rescale_MET:
+    2016_PreVFP: True
+    2016_PostVFP: True
+    "2017": True
+    "2018": True
+    2022_preEE: True
+    2022_postEE: True
+    2023_preBPix: True
+    2023_postBPix: True
+    "2024": True
