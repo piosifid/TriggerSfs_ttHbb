@@ -23,9 +23,15 @@ def get_sf_trigger_DL(events, params, year):
 
     trig_sf_cset = correctionlib.CorrectionSet.from_file(trig_sf_file)
 
-    trig_sfs_DL = trig_sf_cset[params_trig_sf["name"]].evaluate(lep_flav, lep_leading_pt, lep_trailing_pt)
-    trig_sfs_DLUp = trig_sf_cset[params_trig_sf["name"] + "_totalUp"].evaluate(lep_flav, lep_leading_pt, lep_trailing_pt)
-    trig_sfs_DLDown = trig_sf_cset[params_trig_sf["name"] + "_totalDown"].evaluate(lep_flav, lep_leading_pt, lep_trailing_pt)
+    # make_trigger_sf.py produces ONE correction per name, with a 4th
+    # "variation" string input (nominal/statUp/.../totalUp/totalDown) —
+    # not three separately-named corrections. Look it up once and pass
+    # the desired variation as the last argument.
+    trig_sf_corr = trig_sf_cset[params_trig_sf["name"]]
+
+    trig_sfs_DL = trig_sf_corr.evaluate(lep_flav, lep_leading_pt, lep_trailing_pt, "nominal")
+    trig_sfs_DLUp = trig_sf_corr.evaluate(lep_flav, lep_leading_pt, lep_trailing_pt, "totalUp")
+    trig_sfs_DLDown = trig_sf_corr.evaluate(lep_flav, lep_leading_pt, lep_trailing_pt, "totalDown")
 
     return trig_sfs_DL, trig_sfs_DLUp, trig_sfs_DLDown
 
