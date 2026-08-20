@@ -96,12 +96,20 @@ single-correction-with-`variation`-input shape that `make_trigger_sf.py` produce
 
 ## How to run — command reference
 
-*(draft — flags not yet fully confirmed against your actual usage)*
+Executor flags (`-e dask@swan -ro params/executor_options.yaml`) are confirmed — this pipeline runs
+against a Dask cluster from SWAN, connected via the scheduler URL in `params/executor_options.yaml`.
+The `--cfg parameters_dump.yaml -op <plotting-style yaml>` pattern for `trigger_efficiency.py` is
+confirmed too, cross-checked against the real working commands in `hadronic/scripts/trigger_sf/README.md`
+and the Run 2 predecessor at `semilepton/configs/ttHbb-Run2/semileptonic/semileptonic_triggerSF/README.md`
+— every `pocket_coffea run` writes a `parameters_dump.yaml` (the fully-resolved run parameters) into
+its own output directory, and that's what `--cfg` must point to; `-op` layers the plotting-style yaml
+(with the correlation values) on top of it. What's still a guess: the exact histogram/variable name
+in the final filenames (`lepton_pt_both` below) — confirm that's the right one for your binning.
 
 ### Step 1 — Correlation systematic (once per year, before anything else)
 
 ```bash
-pocket_coffea run --cfg correlation.py -o out_corr_2024 ...
+pocket_coffea run --cfg correlation.py -o out_corr_2024 -e dask@swan -ro params/executor_options.yaml
 ```
 
 Then open `Correlation_Calc.ipynb`, set `coffea_path = "out_corr_2024/output_all.coffea"`, run it,
@@ -111,10 +119,13 @@ and copy the resulting correlation fraction into `params/plotting_style.yaml` un
 ### Step 2 — Histogram production (one run per flavor)
 
 ```bash
-pocket_coffea run --cfg Uncertainty_cfg_DE.py -o out_ee_hist   ...
-pocket_coffea run --cfg Uncertainty_cfg_DM.py -o out_mumu_hist ...
-pocket_coffea run --cfg Uncertainty_cfg_EM.py -o out_emu_hist  ...
+pocket_coffea run --cfg Uncertainty_cfg_DE.py -o out_ee_hist   -e dask@swan -ro params/executor_options.yaml
+pocket_coffea run --cfg Uncertainty_cfg_DM.py -o out_mumu_hist -e dask@swan -ro params/executor_options.yaml
+pocket_coffea run --cfg Uncertainty_cfg_EM.py -o out_emu_hist  -e dask@swan -ro params/executor_options.yaml
 ```
+
+Each run writes both `out_ee_hist/output_all.coffea` and `out_ee_hist/parameters_dump.yaml` —
+`trigger_efficiency.py` in the next step needs both files from the same run.
 
 ### Step 3 — Efficiency/SF computation (three passes per flavor)
 
@@ -124,15 +135,15 @@ and output directory names each time. Shown here for `ee`:
 ```bash
 # 3a. Edit trigger_efficiency.py: uncomment ONLY `plot_efficiency_maps_spliteras`
 #     in the `for function in [...]:` list near the bottom of the file, comment out the rest.
-python trigger_efficiency.py --cfg params/plotting_style.yaml \
-    -o out_ee_era -i out_ee_hist/output_all.coffea --save_plots
+python trigger_efficiency.py --cfg out_ee_hist/parameters_dump.yaml -op params/plotting_style.yaml \
+    -i out_ee_hist/output_all.coffea -o out_ee_era --save_plots
 # -> writes out_ee_era/trigger_efficiency/{histname}__era__{cat}.npy
 
 # 3b. Edit trigger_efficiency.py again: uncomment `plot_efficiency_maps_splitMET`,
 #     `plot_efficiency_maps_splitNJets`, and `plot_efficiency_maps_splitNPV` together,
 #     comment out `plot_efficiency_maps_spliteras`.
-python trigger_efficiency.py --cfg params/plotting_style.yaml \
-    -o out_ee_env -i out_ee_hist/output_all.coffea --save_plots
+python trigger_efficiency.py --cfg out_ee_hist/parameters_dump.yaml -op params/plotting_style.yaml \
+    -i out_ee_hist/output_all.coffea -o out_ee_env --save_plots
 # -> writes out_ee_env/trigger_efficiency/{histname}__env_{met,njets,npv}__{cat}.npy
 
 # 3c. Copy the .npy files from both passes into the folder the final pass will read from.
@@ -142,14 +153,15 @@ cp out_ee_env/trigger_efficiency/*__env_*.npy       out_ee_final/trigger_efficie
 
 # 3d. Edit trigger_efficiency.py one more time: comment out ALL the split functions,
 #     leave only `plot_efficiency_maps` active.
-python trigger_efficiency.py --cfg params/plotting_style.yaml \
-    -o out_ee_final -i out_ee_hist/output_all.coffea --save_plots --overwrite
+python trigger_efficiency.py --cfg out_ee_hist/parameters_dump.yaml -op params/plotting_style.yaml \
+    -i out_ee_hist/output_all.coffea -o out_ee_final --save_plots --overwrite
 # -> reads the copied .npy files and writes the final rich JSON:
 #    out_ee_final/trigger_efficiency/{histname}__complete.json
 ```
 
-Do the same 3a–3d sequence for `mumu` (using `out_mumu_hist/output_all.coffea`) and `emu`
-(using `out_emu_hist/output_all.coffea`).
+Do the same 3a–3d sequence for `mumu` (using `out_mumu_hist/output_all.coffea` and
+`out_mumu_hist/parameters_dump.yaml`) and `emu` (using `out_emu_hist/output_all.coffea` and
+`out_emu_hist/parameters_dump.yaml`).
 
 ### Step 4 — Combine into the final correctionlib JSON
 
@@ -163,9 +175,5 @@ python make_trigger_sf.py \
     --hist-label lepton_pt_both_2024
 ```
 
-A couple of things filled in with placeholders/best guesses that should be double-checked: the
-exact `--cfg` value for `trigger_efficiency.py` (using `params/plotting_style.yaml` directly here —
-confirm that's a complete, valid config on its own, or whether it needs merging with other yaml
-files first via `-op`), and the rich-JSON output filename pattern (`{histname}__complete.json`
-comes from `PerVariableAccumulator.save()`, named after whichever histogram variable is used for
-the final SF — `lepton_pt_both` is a guess, confirm that's the right one).
+`lepton_pt_both` is a guess for the histogram/variable name used for the 2D SF maps — confirm
+that's the right one before relying on the exact filenames above.
