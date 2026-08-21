@@ -32,7 +32,7 @@ def _sanitize_content(matrix_2d: List[List[float]], zero_to_one=False) -> List[f
             out.append(1.0)
     return out
 
-def _build_multibinning(x_name, y_name, x_edges, y_edges, content_2d, flow="error"):
+def _build_multibinning(x_name, y_name, x_edges, y_edges, content_2d, flow="clamp"):
     return {
         "nodetype": "multibinning",
         "inputs": [x_name, y_name],
@@ -42,7 +42,12 @@ def _build_multibinning(x_name, y_name, x_edges, y_edges, content_2d, flow="erro
     }
 
 def _category_variation(var_to_node: Dict[str, Any]) -> Dict[str, Any]:
-    return {"nodetype": "category", "input": "variation", "content": var_to_node}
+    # correctionlib schema v2 requires a "category" node's content to be a LIST of
+    # {"key": ..., "value": ...} objects, not a plain dict keyed by variation name.
+    # A raw dict here produces a JSON file that looks right but fails to even load
+    # in correctionlib (schema validation error on "content").
+    content = [{"key": k, "value": v} for k, v in var_to_node.items()]
+    return {"nodetype": "category", "input": "variation", "content": content}
 
 def _pick_variations(maps_block: Dict[str, Any]) -> List[str]:
     order = ["nominal","statDown","statUp","eraDown","eraUp",
@@ -59,7 +64,7 @@ def _pick_variations(maps_block: Dict[str, Any]) -> List[str]:
     return present
 
 def _convert_block_to_category_node(block: Dict[str, Any],
-                                    x_in="pt_leading", y_in="pt_trailing", flow="error") -> Dict[str, Any]:
+                                    x_in="pt_leading", y_in="pt_trailing", flow="clamp") -> Dict[str, Any]:
     axes = block["axes"]
     x_edges = axes["x"]["edges"]
     y_edges = axes["y"]["edges"]
@@ -83,7 +88,9 @@ def _convert_block_to_category_node(block: Dict[str, Any],
 def _assert_same_edges(category_nodes: List[Dict[str,Any]]) -> None:
     def _edges_from_cat(cat_node):
         assert cat_node["nodetype"] == "category"
-        first = next(iter(cat_node["content"].values()))
+        # content is now a list of {"key": ..., "value": ...} (correctionlib schema v2),
+        # not a dict -- see _category_variation.
+        first = cat_node["content"][0]["value"]
         return first["edges"]
     e0 = _edges_from_cat(category_nodes[0])
     for i, n in enumerate(category_nodes[1:], start=1):
@@ -132,12 +139,12 @@ def build_single_flavor_binned_correction(rich_files: List[Path],
     cat_nodes: Dict[str, Any] = {}
     for cat_key, flav in CHANNELS.items():
         cat_nodes[flav] = _convert_block_to_category_node(blocks[cat_key],
-                                                          x_in="pt_leading", y_in="pt_trailing", flow="error")
+                                                          x_in="pt_leading", y_in="pt_trailing", flow="clamp")
     # check binning compatibility
     _assert_same_edges([cat_nodes["ee"], cat_nodes["emu"], cat_nodes["mumu"]])
 
-    # pull input names from any leaf
-    any_leaf = next(iter(cat_nodes["ee"]["content"].values()))
+    # pull input names from any leaf (content is a list of {"key","value"}, see _category_variation)
+    any_leaf = cat_nodes["ee"]["content"][0]["value"]
     x_name, y_name = any_leaf["inputs"]
 
     combined = {

@@ -8,8 +8,18 @@ def _asarr(x):
     return np.asarray(x, dtype=float)
 
 def _aslist(x):
+    # For uncertainty magnitudes ("abs") and bin edges: missing/undefined -> 0.
     a = _asarr(x)
     a = np.nan_to_num(a, nan=0.0, posinf=0.0, neginf=0.0)
+    return a.tolist()
+
+def _aslist_sf(x):
+    # For scale-factor-valued fields ("sf"): a bin with no MC/data statistics produces
+    # NaN (0/0) upstream, which used to be written out as a literal SF of 0.0 here --
+    # multiplying an event weight by that would zero it out entirely. 1.0 (no correction)
+    # is the correct neutral placeholder for a missing scale factor.
+    a = _asarr(x)
+    a = np.nan_to_num(a, nan=1.0, posinf=1.0, neginf=1.0)
     return a.tolist()
 
 def _load_maybe(path, fallback=0.0):
@@ -137,7 +147,7 @@ def build_complete_json_block_2d(emap, cat, *, energy_str="13.6 TeV") -> Dict[st
             },
         },
         "maps": {
-            "nominal": { "sf": _aslist(sf_nom) },
+            "nominal": { "sf": _aslist_sf(sf_nom) },
             "components": {
                 "stat":      { "abs": _aslist(stat_abs) },
                 **({"era": { "abs": _aslist(era_abs) }} if era_abs is not None else {}),
@@ -147,21 +157,21 @@ def build_complete_json_block_2d(emap, cat, *, energy_str="13.6 TeV") -> Dict[st
                 "corr":      { "abs": _aslist(corr_abs) },
             },
             "variations": {
-                "statDown":  { "sf": _aslist(statDown)  },
-                "statUp":    { "sf": _aslist(statUp)    },
-                **({"eraDown": { "sf": _aslist(eraDown) }, "eraUp": { "sf": _aslist(eraUp) }} if era_abs is not None else {}),
+                "statDown":  { "sf": _aslist_sf(statDown)  },
+                "statUp":    { "sf": _aslist_sf(statUp)    },
+                **({"eraDown": { "sf": _aslist_sf(eraDown) }, "eraUp": { "sf": _aslist_sf(eraUp) }} if era_abs is not None else {}),
                 **({
-                    "metDown":   { "sf": _aslist(metDown)   },
-                    "metUp":     { "sf": _aslist(metUp)     },
-                    "njetsDown": { "sf": _aslist(njetsDown) },
-                    "njetsUp":   { "sf": _aslist(njetsUp)   },
-                    "npvDown":   { "sf": _aslist(npvDown)   },
-                    "npvUp":     { "sf": _aslist(npvUp)     },
+                    "metDown":   { "sf": _aslist_sf(metDown)   },
+                    "metUp":     { "sf": _aslist_sf(metUp)     },
+                    "njetsDown": { "sf": _aslist_sf(njetsDown) },
+                    "njetsUp":   { "sf": _aslist_sf(njetsUp)   },
+                    "npvDown":   { "sf": _aslist_sf(npvDown)   },
+                    "npvUp":     { "sf": _aslist_sf(npvUp)     },
                 } if all_env_exist else {}),
-                "corrDown":  { "sf": _aslist(corrDown)  },
-                "corrUp":    { "sf": _aslist(corrUp)    },
-                "totalDown": { "sf": _aslist(totalDown) },
-                "totalUp":   { "sf": _aslist(totalUp)   },
+                "corrDown":  { "sf": _aslist_sf(corrDown)  },
+                "corrUp":    { "sf": _aslist_sf(corrUp)    },
+                "totalDown": { "sf": _aslist_sf(totalDown) },
+                "totalUp":   { "sf": _aslist_sf(totalUp)   },
             },
         },
     }
