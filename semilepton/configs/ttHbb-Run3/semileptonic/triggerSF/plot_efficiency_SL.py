@@ -1055,7 +1055,15 @@ class EfficiencyMap:
             self.h_mc[self.slicing_mc_inclusive].project(*self.varnames).variances()
         )
         eff_mc = np.nan_to_num(num_mc / den_mc)
-        sf = np.nan_to_num(eff_data / eff_mc)
+        # np.nan_to_num defaults NaN -> 0.0, which is wrong for a scale factor: an
+        # undefined ratio (0/0, e.g. a bin with no MC/data statistics -- such as the
+        # kinematically-forbidden pt_trailing > pt_leading corner) would then get
+        # baked in as SF = 0.0, silently zeroing out any event weight it's later
+        # multiplied into. Default to 1.0 (no correction) instead, wherever eff_mc
+        # is zero (this also covers eff_data == 0 there, i.e. an actual 0/0).
+        with np.errstate(divide='ignore', invalid='ignore'):
+            sf = np.where(eff_mc != 0, eff_data / eff_mc, 1.0)
+        sf = np.nan_to_num(sf, nan=1.0, posinf=1.0, neginf=1.0)
         sf = np.where(sf < 100, sf, 100)
         if var == 'nominal':
             self.sf_nominal = sf

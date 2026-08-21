@@ -177,7 +177,9 @@ def save_corrections(corrections):
             sfhist = hist.Hist(axis_variation, *axes, data=stack)
             sfhist.label = "out"
             sfhist.name = f"sf_{cat.split('_pass')[0]}"
-            sfhist.view(flow=True)[np.isnan(sfhist.view(flow=True))] = 0.01
+            # Neutral placeholder for any residual undefined SF (no correction == 1.0,
+            # not 0.01) -- see the same fix in compute_efficiency()/sf_json_export.py.
+            sfhist.view(flow=True)[np.isnan(sfhist.view(flow=True))] = 1.0
 
             # Export correctionlib JSON
             clibcorr = correctionlib.convert.from_histogram(sfhist, flow='clamp')
@@ -236,7 +238,9 @@ def save_corrections_2(corrections):
             sfhist = hist.Hist(axis_variation, *axes, data=stack)
             sfhist.label = "out"
             sfhist.name = f"sf_{cat.split('_pass')[0]}"
-            sfhist.view(flow=True)[np.isnan(sfhist.view(flow=True))] = 0.01 #aadded by me
+            # Neutral placeholder for any residual undefined SF (no correction == 1.0,
+            # not 0.01) -- see the same fix in compute_efficiency()/sf_json_export.py.
+            sfhist.view(flow=True)[np.isnan(sfhist.view(flow=True))] = 1.0 #aadded by me
 
             # The correction is built with the option flow='clamp' such that if the variable exceeds the range, the SF corresponding to the closest bin is applied
             clibcorr = correctionlib.convert.from_histogram(sfhist, flow='clamp')
