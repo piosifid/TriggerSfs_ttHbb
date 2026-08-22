@@ -1,5 +1,19 @@
 fontsize: 20
 plotting_style:
+  plot_upper_label:
+    by_year:
+      "2022_preEE": 7.98
+      "2022_postEE": 26.67
+      "2023_preBPix": 17.79
+      "2023_postBPix": 9.45
+      "2024": 109.08
+  fontsize: 22
+  correlation:
+    "2024":
+      FH_1b_pass:   1.00028378   # nbjets=1
+      FH_2b_pass:   0.99996672   # nbjets=2
+      FH_3b_pass:   0.99996994   # nbjets=3 (update with full run)
+      FH_4b_pass:   0.99990834   # nbjets=4 (update with full run)
   parameters_eff:
     "2024":
       FH_pass:
@@ -206,7 +220,7 @@ plotting_style:
       FH_3b_pass:
         label: FH (n_b = 3)
       FH_4b_pass:
-        label: "FH (n_b #geq 4)"
+        label: FH (n_b = 4)
       FH_7jet_pass:
         label: FH (n_jets #geq 7)
       data:
