@@ -9,6 +9,26 @@ plotting_style:
       "2024": 109.08
   fontsize: 22
   correlation:
+    "2022_preEE":
+      FH_1b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_2b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_3b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_4b_pass:   1.0   # not yet measured -- update after correlation run for this year
+    "2022_postEE":
+      FH_1b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_2b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_3b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_4b_pass:   1.0   # not yet measured -- update after correlation run for this year
+    "2023_preBPix":
+      FH_1b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_2b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_3b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_4b_pass:   1.0   # not yet measured -- update after correlation run for this year
+    "2023_postBPix":
+      FH_1b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_2b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_3b_pass:   1.0   # not yet measured -- update after correlation run for this year
+      FH_4b_pass:   1.0   # not yet measured -- update after correlation run for this year
     "2024":
       FH_1b_pass:   1.00028378   # nbjets=1
       FH_2b_pass:   0.99996672   # nbjets=2
@@ -220,7 +240,7 @@ plotting_style:
       FH_3b_pass:
         label: FH (n_b = 3)
       FH_4b_pass:
-        label: FH (n_b = 4)
+        label: "FH (n_b #geq 4)"
       FH_7jet_pass:
         label: FH (n_jets #geq 7)
       data:
